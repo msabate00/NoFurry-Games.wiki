@@ -26,3 +26,8 @@ Our current aim is to recreate an arcade videogame, called "SHINOBI" using SDL.
 
 
 
+<hr>
+# References:
+
+- Shinobi (1987 video game): https://en.wikipedia.org/wiki/Shinobi_(1987_video_game)
+
