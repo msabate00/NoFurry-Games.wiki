@@ -24,9 +24,10 @@ Our current aim is to recreate an arcade videogame, called "SHINOBI" using SDL.
 
 ![Cover of videogame SHINOBI](https://i.blogs.es/7fdeb2/110409_shinobi/1366_2000.jpg)
 
-
+Shinobi (忍) is a side-scrolling hack-and-slash action game produced by Sega, originally released for arcades on the Sega System 16 board in 1987. The player controls ninja Joe Musashi, to stop the Zeed terrorist organization from kidnapping students of his clan.
 
 <hr>
+
 # References:
 
 - Shinobi (1987 video game): https://en.wikipedia.org/wiki/Shinobi_(1987_video_game)
