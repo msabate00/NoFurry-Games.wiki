@@ -19,3 +19,10 @@ Our current aim is to recreate an arcade videogame, called "SHINOBI" using SDL.
 
 (Imagen del equipo)
 
+
+# SHINOBI
+
+![Cover of videogame SHINOBI](https://i.blogs.es/7fdeb2/110409_shinobi/1366_2000.jpg)
+
+
+
