@@ -2,6 +2,18 @@
 
 ## Mood analysis
 
+We can see that they have tried to make it as realistic as possible, in the same main menu can be clearly seen with those well-defined and drawn eyes, in turn the red color indicates that it will be a violent game and action and even that we can get angry. (Which is quite assured, since we die of a single blow, and we will have to repeat the level).
+
+It is a video game where the artistic part tries not to look completely cartoon, although there are elements such as fireballs, Spider-Man, throw infinite weapons, skills, etc..
+
+Clearly, inspiration is taken from the ninja series of that time. Since we can see it represented in the characterization of the enemies. Where, either by features or attire, you can see that they do not belong to the side of the ninjas.
+
+Everything has enough detail, I try to make it look as real as possible. Our character has many curves and convexities, while the enemies are full of angles, either by the stick, the ribbons of clothing or feet.
+
+In the background section it looks like they have used more saturated colors to clearly differentiate it from the main thing.
+
+
+
 ## Sprites
 
 ### Obtaining sprites
