@@ -42,5 +42,3 @@ Here you will find an image with all the sprites that the player can make:
 
 
 ## Level art
-
-## Image resolutions
