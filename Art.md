@@ -154,7 +154,7 @@ Here you will find an image with all the sprites that the player can make:
 
 #### Hostage
 
-table>
+<table>
 <tr>
 <th>idle</th><th>Rescued</th>
 </tr>
