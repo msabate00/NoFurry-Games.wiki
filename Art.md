@@ -69,6 +69,38 @@ Here you will find an image with all the sprites that the player can make:
 
 #### Enemy pistol
 
+<table>
+<tr>
+<th>Attack</th><th>Dying</th><th>Punched</th><th>Bullet</th>
+</tr>
+<tr>
+<td>
+
+![ataque](https://user-images.githubusercontent.com/71668554/221434248-31216382-b43c-4c29-a12a-fc199503836b.gif)
+</td>
+<td>
+
+![mureto_1](https://user-images.githubusercontent.com/71668554/221434260-0ae5e0d5-d348-454d-8c7a-727cd8127455.png)
+![muerto_2](https://user-images.githubusercontent.com/71668554/221434268-27f162a0-0423-4a2b-a235-6de477f9b67d.png)
+
+</td>
+<td>
+
+![saltar_en_el](https://user-images.githubusercontent.com/71668554/221434274-bfe57e4b-8f10-4092-9682-0734b21ad974.png)
+</td>
+
+<td>
+
+![disparo](https://user-images.githubusercontent.com/71668554/221434291-b46bbb27-b61d-4d84-b5ac-e4c381c05644.gif)
+
+
+</td>
+</tr>
+
+
+</table>
+
+
 #### Enemy knife
 
 #### Enemy purple shield
