@@ -154,5 +154,19 @@ Here you will find an image with all the sprites that the player can make:
 
 #### Hostage
 
+table>
+<tr>
+<th>idle</th><th>Rescued</th>
+</tr>
+<tr>
+<td>
+
+![idle](https://user-images.githubusercontent.com/71668554/221435656-997b246b-b083-4912-848b-80c407a12f50.gif)
+</td>
+<td>
+
+![rescatado](https://user-images.githubusercontent.com/71668554/221435665-c0ab418f-d948-44ba-878d-635041313902.gif)
+</td>
+
 
 ## Level art
