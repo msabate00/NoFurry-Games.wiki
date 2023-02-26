@@ -17,7 +17,7 @@ Our current aim is to recreate an arcade videogame, called "SHINOBI" using SDL.
 - Martí Sabaté. Github: [@msabate00](https://github.com/msabate00). Responsibility: ???
 
 
-![](https://drive.google.com/file/d/1vAELl3sD9-ay7m8EguO1Du_iU0W8dxv3/view?usp=share_link)
+![](https://imagesw.pizap.com/a/621800458pizapw1677415303.jpg)
 
 
 # SHINOBI
