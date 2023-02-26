@@ -19,8 +19,14 @@ In the background section, it looks like they have used more saturated colors to
 ### Obtaining sprites
 After a lot of research we came up with a method, which is not very fast, but it works for us to accomplish what we want to do.
 Using the MAME emulator, before opening it, by command line we say that we want to save the frames in an MNG (It is a type of file that basically is a set of PNG images).
-(image)
+
+![image](https://user-images.githubusercontent.com/71668554/221434915-7b75c6e4-72c1-4c9a-9679-49b1e3b0a7d8.png)
+
+
 Once we have the MNG file generated, we can transform it into PDF thanks to a converter, and the result to multiple PNG thanks to another converter.
+
+![image](https://user-images.githubusercontent.com/71668554/221434987-e9139fb3-0941-4054-9e31-7ae397e3ec87.png)
+
 
 ### Player
 Here you will find an image with all the sprites that the player can make:
