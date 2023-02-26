@@ -167,6 +167,8 @@ Here you will find an image with all the sprites that the player can make:
 
 ![rescatado](https://user-images.githubusercontent.com/71668554/221435665-c0ab418f-d948-44ba-878d-635041313902.gif)
 </td>
+</tr>
+</table>
 
 
 ## Level art
