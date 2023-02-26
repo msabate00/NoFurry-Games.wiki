@@ -109,6 +109,45 @@ Here you will find an image with all the sprites that the player can make:
 
 #### Enemy knife
 
+<table>
+<tr>
+<th>Walk</th><th>Attack</th><th>Dying</th><th>Jump</th>
+</tr>
+<tr>
+<td>
+
+![andar](https://user-images.githubusercontent.com/71668554/221435286-9295060f-df6a-437f-8861-5961dbc33f2c.gif)
+
+</td>
+<td>
+
+![atacar_1](https://user-images.githubusercontent.com/71668554/221435291-a4b114ac-a24a-4098-97c3-251d9e14d3c7.png)
+![atacar_2](https://user-images.githubusercontent.com/71668554/221435293-6841600c-e360-4be5-9e4a-23a0ce5c5bf2.png)
+
+
+</td>
+<td>
+
+![morir_1](https://user-images.githubusercontent.com/71668554/221435301-f1d5a710-dd9b-4905-a36a-afec6c2a9dfa.png)
+![morir_2](https://user-images.githubusercontent.com/71668554/221435303-984c60f2-2aea-46dc-bfd5-7bc80ce39d51.png)
+![morir_3](https://user-images.githubusercontent.com/71668554/221435306-581ef6e8-dd68-4df0-9096-1e6acf8a91e8.png)
+
+</td>
+
+<td>
+
+![saltar_1](https://user-images.githubusercontent.com/71668554/221435311-5f733a31-1fa1-494b-9d8b-7596bb1aa858.png)
+![saltar_2](https://user-images.githubusercontent.com/71668554/221435314-bd5f0e0f-a284-4013-8c00-5e041b6a8018.png)
+
+
+
+</td>
+</tr>
+
+
+</table>
+
+
 #### Enemy purple shield
 
 ### Others
