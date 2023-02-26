@@ -18,11 +18,11 @@ Here you will find an image with all the sprites that the player can make:
 
 #### Basic enemy
 
-#### Basic enemy
+#### Enemy pistol
 
-#### Basic enemy
+#### Enemy knife
 
-#### Basic enemy
+#### Enemy purple shield
 
 ### Others
 
