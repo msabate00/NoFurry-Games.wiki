@@ -45,11 +45,22 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 <tr>
 <td>
 
-![andar_1](https://user-images.githubusercontent.com/71668554/221433739-8422d072-afa7-4e53-9f05-dd25433f7680.gif)
+![andar_1](https://user-images.githubusercontent.com/71668554/221433739-8422d072-afa7-4e53-9f05-dd25433f7680.gif)<br>
+![andar_1](https://user-images.githubusercontent.com/71668554/221436160-d0b536e1-e1dc-4d02-a253-3e3f73b3091e.png)
+![andar_2](https://user-images.githubusercontent.com/71668554/221436148-ba0e6eb6-d1a7-4b65-b148-9ab1253d170c.png)
+![andar_3](https://user-images.githubusercontent.com/71668554/221436149-fa9dcea9-92ef-4db6-b01f-df417238c788.png)
+
+
 </td>
 <td>
 
-![atacar](https://user-images.githubusercontent.com/71668554/221433778-05300feb-0f3f-4f24-adda-5a3572825f2f.gif)
+![atacar](https://user-images.githubusercontent.com/71668554/221433778-05300feb-0f3f-4f24-adda-5a3572825f2f.gif)<br>
+
+![atacar_1](https://user-images.githubusercontent.com/71668554/221436188-afd0953a-4657-4085-b7df-bf67d5caa42b.png)
+![atacar_2](https://user-images.githubusercontent.com/71668554/221436190-065d4aa1-c7b1-41f4-91e4-bf08cd464bde.png)
+![atacar_3](https://user-images.githubusercontent.com/71668554/221436191-81fabd37-31dd-4ab1-aac0-15da65161e89.png)
+
+
 </td>
 <td>
 
@@ -84,7 +95,15 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 <tr>
 <td>
 
-![ataque](https://user-images.githubusercontent.com/71668554/221434248-31216382-b43c-4c29-a12a-fc199503836b.gif)
+![ataque](https://user-images.githubusercontent.com/71668554/221434248-31216382-b43c-4c29-a12a-fc199503836b.gif)<br>
+
+![ataque_1](https://user-images.githubusercontent.com/71668554/221436207-4c73b4f8-835d-4393-b9f9-0484cc5cb83c.png)
+![ataque_2](https://user-images.githubusercontent.com/71668554/221436208-23eb7173-9b63-4b3d-9cb2-a3f6b7c336a7.png)
+![ataque_3](https://user-images.githubusercontent.com/71668554/221436209-97e3fd57-5e24-4b06-a541-3b9fbc3d39e1.png)
+![ataque_4](https://user-images.githubusercontent.com/71668554/221436212-f4371cbd-e280-4f8e-9a3c-c48999aced70.png)
+
+
+
 </td>
 <td>
 
@@ -99,7 +118,11 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 <td>
 
-![disparo](https://user-images.githubusercontent.com/71668554/221434291-b46bbb27-b61d-4d84-b5ac-e4c381c05644.gif)
+![disparo](https://user-images.githubusercontent.com/71668554/221434291-b46bbb27-b61d-4d84-b5ac-e4c381c05644.gif)<br>
+
+![disparo_1](https://user-images.githubusercontent.com/71668554/221436222-7dd497a7-ce8a-49ad-85d5-9371a9bcc243.png)
+![disparo_2](https://user-images.githubusercontent.com/71668554/221436223-f445a8aa-af80-4127-89ad-46c34af6d1d8.png)
+
 
 
 </td>
@@ -118,7 +141,11 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 <tr>
 <td>
 
-![andar](https://user-images.githubusercontent.com/71668554/221435286-9295060f-df6a-437f-8861-5961dbc33f2c.gif)
+![andar](https://user-images.githubusercontent.com/71668554/221435286-9295060f-df6a-437f-8861-5961dbc33f2c.gif)<br>
+
+![andar_2](https://user-images.githubusercontent.com/71668554/221436235-2693eb50-160e-4ed5-93f2-033061f1b6a0.png)
+![andar_3](https://user-images.githubusercontent.com/71668554/221436236-f8457d77-2ac1-46b7-89c3-1f85ab4f6162.png)
+![andar_1](https://user-images.githubusercontent.com/71668554/221436237-10c75188-e86b-4d03-a1b3-ee5fadfcb27b.png)
 
 </td>
 <td>
@@ -163,11 +190,25 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 <tr>
 <td>
 
-![idle](https://user-images.githubusercontent.com/71668554/221435656-997b246b-b083-4912-848b-80c407a12f50.gif)
+![idle](https://user-images.githubusercontent.com/71668554/221435656-997b246b-b083-4912-848b-80c407a12f50.gif)<br>
+![idle_1](https://user-images.githubusercontent.com/71668554/221436263-f51c1293-631a-4b14-8cac-05a5cc7dd2c1.png)
+![idle_2](https://user-images.githubusercontent.com/71668554/221436264-3d9bb0aa-db45-471b-9c30-fd0c57617d07.png)
+![idle_3](https://user-images.githubusercontent.com/71668554/221436265-5b721829-062c-4b4d-89c5-553e15d2f567.png)
+![idle_4](https://user-images.githubusercontent.com/71668554/221436266-e5e69b28-77e9-4ae2-97ff-aa5e64263678.png)
+
+
+
 </td>
 <td>
 
-![rescatado](https://user-images.githubusercontent.com/71668554/221435665-c0ab418f-d948-44ba-878d-635041313902.gif)
+![rescatado](https://user-images.githubusercontent.com/71668554/221435665-c0ab418f-d948-44ba-878d-635041313902.gif)<br>
+
+![rescatado_1](https://user-images.githubusercontent.com/71668554/221436279-6444be85-d393-43d1-9c11-d6045597077f.png)
+![rescatado_2](https://user-images.githubusercontent.com/71668554/221436280-1fbeb1c4-d253-4f60-9952-9536ef1ef766.png)
+![rescatado_3](https://user-images.githubusercontent.com/71668554/221436281-2252109b-f52a-4fcd-8d1e-1a862ba4a3ce.png)
+![rescatado_4](https://user-images.githubusercontent.com/71668554/221436282-984c371f-cb90-433d-a8f1-107a22a7f437.png)
+
+
 </td>
 </tr>
 </table>
