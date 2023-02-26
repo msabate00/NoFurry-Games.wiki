@@ -30,6 +30,43 @@ Here you will find an image with all the sprites that the player can make:
 
 #### Basic enemy
 
+<table>
+<tr>
+<th>Walk</th><th>Attack</th><th>Punched</th><th>Dying</th><th>Jump</th>
+</tr>
+<tr>
+<td>
+
+![andar_1](https://user-images.githubusercontent.com/71668554/221433739-8422d072-afa7-4e53-9f05-dd25433f7680.gif)
+</td>
+<td>
+
+![atacar](https://user-images.githubusercontent.com/71668554/221433778-05300feb-0f3f-4f24-adda-5a3572825f2f.gif)
+</td>
+<td>
+
+![golpeado](https://user-images.githubusercontent.com/71668554/221433791-0a80e7cc-4e40-4ecf-a6f2-4e824588632b.png)
+</td>
+<td>
+
+![muriendo_1](https://user-images.githubusercontent.com/71668554/221433800-500abe9f-1014-4b72-a746-7ca0a9c85b0c.png)
+![muriendo_2](https://user-images.githubusercontent.com/71668554/221433804-6f849fad-3ced-47df-85af-1599714a2ef5.png)
+
+
+</td>
+<td>
+
+![salto_1](https://user-images.githubusercontent.com/71668554/221433838-4b2f6a62-b79f-420c-8b6c-209e276ab55b.png)
+![salto_2](https://user-images.githubusercontent.com/71668554/221433840-7bf6a4d7-6dd7-49ac-a25c-9d2b64af47c8.png)
+![salto_3](https://user-images.githubusercontent.com/71668554/221433844-b6d07f24-8e0c-4529-862a-4a68f7312322.png)
+
+</td>
+</tr>
+
+
+</table>
+
+
 #### Enemy pistol
 
 #### Enemy knife
