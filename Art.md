@@ -218,6 +218,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 ### Level1
 
-![Nivel1_wide_edited](https://user-images.githubusercontent.com/71668554/221436070-cc219a2c-610e-4734-b4e5-b62c436705c1.png)
+![Nivel1_wide_suelo](https://user-images.githubusercontent.com/71668554/221651458-5082a2d3-23f7-43cd-873a-b7752916cff1.png)
+
 
 
