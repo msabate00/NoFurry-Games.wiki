@@ -31,4 +31,8 @@ Shinobi (忍) is a side-scrolling hack-and-slash action game produced by Sega, o
 # References:
 
 - Shinobi (1987 video game): https://en.wikipedia.org/wiki/Shinobi_(1987_video_game)
+- Player Sprites: https://www.spriters-resource.com/arcade/shinobi/sheet/60652/
+- _MAME_ Emulator Documentation: https://docs.mamedev.org/index.html
+
+
 
