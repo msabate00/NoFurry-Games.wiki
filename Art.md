@@ -216,9 +216,16 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 ## Level art
 
-### Level1
+
+
+<table>
+<tr><th>Level1</th></tr>
+<tr><td>
 
 ![Nivel1_wide_suelo](https://user-images.githubusercontent.com/71668554/221651458-5082a2d3-23f7-43cd-873a-b7752916cff1.png)
+
+</td></tr>
+</table>
 
 
 
