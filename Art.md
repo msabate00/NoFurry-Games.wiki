@@ -222,7 +222,11 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 <tr><th>Level1</th></tr>
 <tr><td>
 
-![Nivel1_wide_suelo](https://user-images.githubusercontent.com/71668554/221651458-5082a2d3-23f7-43cd-873a-b7752916cff1.png)
+![Nivel1_wide_suelo](https://user-images.githubusercontent.com/71668554/221651458-5082a2d3-23f7-43cd-873a-b7752916cff1.png)<br>
+![Nivel1_wide_fondo_sin_color](https://user-images.githubusercontent.com/71668554/221665147-686177f0-b3d9-43c0-93f7-04bd1eddedf6.png)<br>
+![Nivel1_wide_todo_color](https://user-images.githubusercontent.com/71668554/221665180-a027ba5a-7e82-40d3-8be9-595cbc5716b7.png)
+
+
 
 </td></tr>
 </table>
