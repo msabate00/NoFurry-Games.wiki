@@ -11,7 +11,7 @@ Our current aim is to recreate an arcade videogame, called "SHINOBI" using SDL.
 ## Team members
 
 - Rafael Fernández. Github: [@ReifeyCode](https://github.com/ReifeyCode). Responsibility: ???
-- Guillem Montes. Github: [@Guillem257](https://github.com/Guillem257). Responsibility: ???
+- Guillem Montes. Github: [@Guillem257](https://github.com/Guillem257). Responsibility: ser furro
 - Eduard Garcia. Github: [@Eduuuuuuuuuuuu](https://github.com/Eduuuuuuuuuuuu). Responsibility: ???
 - Jiajie Lin. Github: [@Linjiajie2002](https://github.com/Linjiajie2002). Responsibility: ???
 - Martí Sabaté. Github: [@msabate00](https://github.com/msabate00). Responsibility: ???
