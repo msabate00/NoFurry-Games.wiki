@@ -191,9 +191,36 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 ![defendiendose_1](https://user-images.githubusercontent.com/71668554/221958277-df24f317-8718-494d-a595-128446c4c2f1.png)
 ![defendiendose_2](https://user-images.githubusercontent.com/71668554/221958283-51f0508c-9387-4259-9f81-0b25aaf52f5a.png)
 ![defendiendose_3](https://user-images.githubusercontent.com/71668554/221958298-c45f53a2-5ee9-48c7-b9a8-0002d7fff4c7.png)
+</td>
+
+<td>
+
+![idle_1](https://user-images.githubusercontent.com/71668554/221958568-fb790070-91ec-435d-aba9-d9a3645aca54.png)
+![idle_2](https://user-images.githubusercontent.com/71668554/221958578-b0cdfd6b-99fc-47e2-bb51-d3a298379511.png)
+</td>
+
+<td>
+
+![ataque_1](https://user-images.githubusercontent.com/71668554/221958673-01bcb953-17ec-4795-9f92-2ea4910673e9.png)
+![ataque_2](https://user-images.githubusercontent.com/71668554/221958678-9d6f87d0-6def-4a98-9999-c621b03d94ec.png)
+![ataque_3](https://user-images.githubusercontent.com/71668554/221958683-0afc033f-0b15-4ddc-858e-cab1a7177e41.png)
+![ataque_4](https://user-images.githubusercontent.com/71668554/221958694-034e03da-fdd8-4ba7-9d24-6394dcdb1b08.png)
+
+</td>
+
+
+<td>
+
+![muriendo](https://user-images.githubusercontent.com/71668554/221958762-5ff02aaa-1f25-43d5-8b9a-d3dcf55d8eb4.gif)<br>
+![muerte_1](https://user-images.githubusercontent.com/71668554/221958794-479f237d-7399-4e60-84ae-050cb903af6f.png)
+![muerte_2](https://user-images.githubusercontent.com/71668554/221958799-045bb6e7-2515-465d-8561-9f7f8704619f.png)
+![muerte_3](https://user-images.githubusercontent.com/71668554/221958808-4e5fe4c8-7b70-4598-8e82-efd8836bce32.png)
 
 
 </td>
+
+
+
 </tr>
 
 </table>
@@ -228,7 +255,6 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 ![rescatado_2](https://user-images.githubusercontent.com/71668554/221436280-1fbeb1c4-d253-4f60-9952-9536ef1ef766.png)
 ![rescatado_3](https://user-images.githubusercontent.com/71668554/221436281-2252109b-f52a-4fcd-8d1e-1a862ba4a3ce.png)
 ![rescatado_4](https://user-images.githubusercontent.com/71668554/221436282-984c371f-cb90-433d-a8f1-107a22a7f437.png)
-
 
 </td>
 </tr>
