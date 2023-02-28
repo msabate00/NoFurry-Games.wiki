@@ -179,6 +179,27 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 #### Enemy purple shield
 
+<table>
+<tr>
+<th>Walk</th><th>Idle</th><th>Attack</th><th>Dying</th>
+</tr>
+<tr>
+<td>
+
+![andar](https://user-images.githubusercontent.com/71668554/221958247-e8ac8653-8e39-41d5-830b-ba0e49a3398f.gif)<br>
+
+![defendiendose_1](https://user-images.githubusercontent.com/71668554/221958277-df24f317-8718-494d-a595-128446c4c2f1.png)
+![defendiendose_2](https://user-images.githubusercontent.com/71668554/221958283-51f0508c-9387-4259-9f81-0b25aaf52f5a.png)
+![defendiendose_3](https://user-images.githubusercontent.com/71668554/221958298-c45f53a2-5ee9-48c7-b9a8-0002d7fff4c7.png)
+
+
+</td>
+</tr>
+
+</table>
+
+
+
 ### Others
 
 #### Hostage
