@@ -19,6 +19,10 @@ After the player dies three times, two options will appear in the video center, 
 
 When the player chooses to end the game, the player is asked to choose his own name.
 
+Next to the two sides of this page, there are 3 types of icons, these are the player's skills, nine are in a column, and each icon will become another icon according to the time.
+At the top of the middle, the left side is the displayed information, the right side is the player's information, the top one is the score obtained, the middle one is the name the player chooses to input, and the bottom one is the remaining time for entering the name.
+
+Below the middle is the keyboard. Players can choose different letters to form their own names. The middle of the 9 shurikens is the currently selected letter or symbol.
 
 ![End](https://user-images.githubusercontent.com/92087408/222197965-1467ce09-cdf9-4bbd-9958-9d1880cea4f3.PNG)
 
