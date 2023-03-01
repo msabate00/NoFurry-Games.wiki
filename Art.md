@@ -225,6 +225,54 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
+### Enemies level 2
+
+#### Explosive Spiderman
+
+<table>
+<tr><th>Walking Wall</th><th>Jumping</th><th>Dying</th></tr>
+<tr>
+<td>
+
+![caminar_pared](https://user-images.githubusercontent.com/71668554/222241279-9bf90be3-e2f5-4081-8dcf-16032212f4ac.gif)<br>
+
+![caminar_pared_1](https://user-images.githubusercontent.com/71668554/222241311-db2b8ad6-835d-4fd6-93af-7eaba5197d0e.png)
+![caminar_pared_2](https://user-images.githubusercontent.com/71668554/222241315-b24a26cd-83f1-47fa-9a8f-3bef54e19a6b.png)
+![caminar_pared_3](https://user-images.githubusercontent.com/71668554/222241322-19df3206-e6b7-45f7-a44f-63bced7d23be.png)
+
+</td>
+
+<td>
+
+![salto_pared_1](https://user-images.githubusercontent.com/71668554/222241442-ed8596be-06b0-4011-8951-b1892f369e7e.png)
+![salto_pared_2](https://user-images.githubusercontent.com/71668554/222241462-c84e6d9f-3d99-471d-8ccb-1c3b372530a3.png)
+![salto_pared_3](https://user-images.githubusercontent.com/71668554/222241480-e27efd0f-a60a-4006-a301-13f6a5320d64.png)
+![salto_pared_4](https://user-images.githubusercontent.com/71668554/222241505-7d8a35b6-1c81-4dd1-8ade-1a6e3b429230.png)
+![salto_pared_5](https://user-images.githubusercontent.com/71668554/222241515-27bc5197-1631-4ed6-a089-ebdc9e11a9a2.png)
+![suelo_idle](https://user-images.githubusercontent.com/71668554/222241538-cbe486d9-9485-4019-ada7-a09aa29f1f69.png)
+
+</td>
+
+<td>
+
+![muerte_salto](https://user-images.githubusercontent.com/71668554/222241619-277fd66f-f367-480f-9f7f-75488f0514ef.gif)<br>
+
+![muerte_ataque_normal](https://user-images.githubusercontent.com/71668554/222241677-d3582905-4916-46e4-a4fe-904074a078ef.png)
+![muerte_pared](https://user-images.githubusercontent.com/71668554/222241684-397d0f89-b59b-4353-b456-b755f2c1512c.png)
+![muerte_4_v2](https://user-images.githubusercontent.com/71668554/222241711-bfe038de-7e4b-4c89-9db0-54885e22a793.png)
+![muerte_5](https://user-images.githubusercontent.com/71668554/222241713-1228a5e3-c5cd-4a88-a787-a73e9c1f713e.png)
+![muerte_6](https://user-images.githubusercontent.com/71668554/222241716-9d15c804-5634-452f-b450-0f17ae1caf4d.png)
+![muerte_2](https://user-images.githubusercontent.com/71668554/222241718-6b451930-565e-4524-b190-72d90f83e372.png)
+![muerte_3](https://user-images.githubusercontent.com/71668554/222241721-c380f72b-b58e-4df2-acfb-a7ef1d7ffc07.png)
+
+
+
+</td>
+
+
+</tr>
+
+</table>
 
 
 ### Others
