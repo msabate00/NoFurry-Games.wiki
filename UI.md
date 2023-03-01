@@ -8,6 +8,11 @@ There will always be a prompt in the center of the screen asking the user to ins
 
 ![Principal](https://user-images.githubusercontent.com/92087408/222180649-c757b2f7-bb58-4832-ac32-c0619d3c96f5.PNG)
 
+![Modo1](https://user-images.githubusercontent.com/92087408/222188639-5d013434-5c00-4c5f-a285-cae0c024dc64.PNG)
+
+![Modo2](https://user-images.githubusercontent.com/92087408/222188659-1c62ecdd-206d-4632-a0f1-1011b1929594.PNG)
+![High Score](https://user-images.githubusercontent.com/92087408/222188672-11444e1d-bf20-4296-9dd9-e0633c3b1bbe.PNG)
+
 ### High scores
 ### End game
 
