@@ -2,19 +2,31 @@
 
 ## Workflow of menus
 ### Intro
-When join the game, in the screen, a ninja is looking left and right in the center of the video.Afterwards, the name of the game (忍) will come to the middle and upper part in a swirling animation. At this time, the first screen is completed. In this screen, there are two The company's logo (SEGA) and the year the game was produced
+When join the game, in the screen, a ninja is looking left and right in the center of the video.Afterwards, the name of the game (忍) will come to the middle and upper part in a swirling animation. At this time, the first screen is completed. In this screen, there are two The company's logo (SEGA) and the year the game was produced.
 
-There will always be a prompt in the center of the screen asking the user to insert coins, if the user does not insert coinsand, will start playing the screen in the game(Users can also insert coins when playing videos)
+There will always be a prompt in the center of the screen asking the user to insert coins, if the user does not insert coinsand, will start playing the screen in the game(Users can also insert coins when playing videos).
 
+If the video is finished playing and the user has not invested coins, it will be played again until the user inserts coins.
 ![Principal](https://user-images.githubusercontent.com/92087408/222180649-c757b2f7-bb58-4832-ac32-c0619d3c96f5.PNG)
 
 ![Modo1](https://user-images.githubusercontent.com/92087408/222188639-5d013434-5c00-4c5f-a285-cae0c024dc64.PNG)
 
 ![Modo2](https://user-images.githubusercontent.com/92087408/222188659-1c62ecdd-206d-4632-a0f1-1011b1929594.PNG)
-![High Score](https://user-images.githubusercontent.com/92087408/222188672-11444e1d-bf20-4296-9dd9-e0633c3b1bbe.PNG)
+
+### End game
+After the player dies three times, two options will appear in the video center, a coin prompt and a time countdown, the two options are [1->continue playing], [2->end game], when the countdown ends, the player still If no choice is made, it will automatically choose to end the game
+![Select option](https://user-images.githubusercontent.com/92087408/222195302-0d5c284d-d0f4-45d3-bd80-beb7f0eb13a4.PNG)
+
+When the player chooses to end the game, the player is asked to choose his own name.
+
+
+![End](https://user-images.githubusercontent.com/92087408/222197965-1467ce09-cdf9-4bbd-9958-9d1880cea4f3.PNG)
+
 
 ### High scores
-### End game
+
+![High Score](https://user-images.githubusercontent.com/92087408/222188672-11444e1d-bf20-4296-9dd9-e0633c3b1bbe.PNG)
+
 
 
 ## HUD Analysis
