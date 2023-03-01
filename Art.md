@@ -275,6 +275,19 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </table>
 
 
+#### Enemy brown shield
+
+<table>
+<tr>
+<th>Idle</th><th>Attack</th><th>Projectile</th><th>Dying</th>
+</tr>
+
+
+</table>
+
+
+
+
 ### Others
 
 #### Hostage
