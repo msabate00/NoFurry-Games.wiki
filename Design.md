@@ -16,6 +16,15 @@ This brings us to the fourth mission. It is titled "Destroy the enemy ninja grou
 Once we defeat the final boss, a text explains that this powerful ninja was the one who taught Joe the art of Ninjuntu, which makes you become invisible. He was obsessed with reinstating the feudalism and civil wars, where the ninjas played a very important role. That is why they created this terrorist group that we must defeat in the game.
 
 ## Analysis of each level
+The first level of the game sets the stage for the rest of the experience. It introduces the player to the basic mechanics of movement, jumping, and shuriken throwing, as well as the game's overall art style and sound design. The level also includes a boss battle, which is a recurring feature of the game.
+
+The second level of Shinobi 1 takes place in a cityscape, which introduces more complex platforming challenges and enemy types. The level also includes a section where the player must rescue hostages while fighting off enemies, adding an element of urgency to the gameplay.
+
+The third level is set in an industrial area and features a boss battle against a helicopter. This level is notably more difficult than the previous levels, with challenging platforming sections and enemies that require precise timing and strategy to defeat.
+
+The fourth level takes place in a cave and introduces a new mechanic: the ability to turn invisible. This adds a new layer of strategy to the gameplay, as the player must time their invisibility carefully to avoid enemy attacks and navigate through the level.
+
+The fifth and final level of Shinobi 1 takes place in a bamboo forest and features a boss battle against a powerful ninja. The level is challenging, with tight platforming sections and a range of enemies that require different strategies to defeat.
 
 ## Gameplay
 
