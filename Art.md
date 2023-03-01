@@ -230,7 +230,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 #### Explosive Spiderman
 
 <table>
-<tr><th>Walking Wall</th><th>Jumping</th><th>Dying</th></tr>
+<tr><th>Walking Wall</th><th>Jumping</th><th>Dying/Attack</th></tr>
 <tr>
 <td>
 
