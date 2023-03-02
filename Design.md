@@ -13,6 +13,10 @@ Once we have defeated the terrorists, the next proposed mission is titled "Enter
 
 After defeating the boss, which in this case is a helicopter, the next mission is indicated; "Attack the logistic base." In this mission, we must venture through a cave, which will lead us to the boss's base, which is a Buddha-robot.
 
+
+<img src="https://user-images.githubusercontent.com/120386255/222415258-f1a388a5-cde7-4664-8676-403e722afae8.jpg" width= "500px">
+
+
 This brings us to the fourth mission. It is titled "Destroy the enemy ninja group." In it, we will go through some Japanese fields until we reach a huge dojo to confront the big samurai boss.
 
 "Destroy the behind-the-scenes ninja" is the fifth and final mission. In it, we must leave the dojo and cross a bamboo forest. At the end, we arrive at the ninja's base, where we must challenge them to a tough battle of tornadoes and katanas.
