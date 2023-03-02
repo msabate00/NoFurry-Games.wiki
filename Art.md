@@ -258,22 +258,24 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 ![muerte_salto](https://user-images.githubusercontent.com/71668554/222241619-277fd66f-f367-480f-9f7f-75488f0514ef.gif)<br>
 
 ![muerte_ataque_normal](https://user-images.githubusercontent.com/71668554/222241677-d3582905-4916-46e4-a4fe-904074a078ef.png)
+![muerte_2](https://user-images.githubusercontent.com/71668554/222241718-6b451930-565e-4524-b190-72d90f83e372.png)
+![muerte_3](https://user-images.githubusercontent.com/71668554/222241721-c380f72b-b58e-4df2-acfb-a7ef1d7ffc07.png)
 ![muerte_4_v2](https://user-images.githubusercontent.com/71668554/222241711-bfe038de-7e4b-4c89-9db0-54885e22a793.png)
 ![muerte_5](https://user-images.githubusercontent.com/71668554/222241713-1228a5e3-c5cd-4a88-a787-a73e9c1f713e.png)
 ![muerte_6](https://user-images.githubusercontent.com/71668554/222241716-9d15c804-5634-452f-b450-0f17ae1caf4d.png)
-![muerte_2](https://user-images.githubusercontent.com/71668554/222241718-6b451930-565e-4524-b190-72d90f83e372.png)
-![muerte_3](https://user-images.githubusercontent.com/71668554/222241721-c380f72b-b58e-4df2-acfb-a7ef1d7ffc07.png)
+
 
 </td>
 
 <td>
 
 ![muerte_pared](https://user-images.githubusercontent.com/71668554/222504849-f66b7857-7c3c-4240-be5c-833539fea640.png)
+![muerte_2](https://user-images.githubusercontent.com/71668554/222241718-6b451930-565e-4524-b190-72d90f83e372.png)
+![muerte_3](https://user-images.githubusercontent.com/71668554/222241721-c380f72b-b58e-4df2-acfb-a7ef1d7ffc07.png)
 ![muerte_4_v2](https://user-images.githubusercontent.com/71668554/222241711-bfe038de-7e4b-4c89-9db0-54885e22a793.png)
 ![muerte_5](https://user-images.githubusercontent.com/71668554/222241713-1228a5e3-c5cd-4a88-a787-a73e9c1f713e.png)
 ![muerte_6](https://user-images.githubusercontent.com/71668554/222241716-9d15c804-5634-452f-b450-0f17ae1caf4d.png)
-![muerte_2](https://user-images.githubusercontent.com/71668554/222241718-6b451930-565e-4524-b190-72d90f83e372.png)
-![muerte_3](https://user-images.githubusercontent.com/71668554/222241721-c380f72b-b58e-4df2-acfb-a7ef1d7ffc07.png)
+
 </td>
 
 <td>
