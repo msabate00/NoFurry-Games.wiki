@@ -3,6 +3,8 @@
 ## Narrative Structure
 At the beginning of the game, we start with mission 1, titled "Purse the terrorists." Next, a map of the city is shown to us. On it, there are 3 yellow squares, and one of them is flashing. This indicates that the first 3 stages before the boss happen in each of the parcels shown. Additionally, the final boss of the mission is shown on the map.
 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DS7O0YnycGJo&psig=AOvVaw0OV3KBUZS8YVgyYT9KQ_de&ust=1677842437454000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCOCvqaaQvf0CFQAAAAAdAAAAABAD)
+
 As we progress, we can observe that until we have rescued some hostages dressed in pink, we cannot finish the stage. When we reach stage 3, we face the boss, who will be waiting for us to fight.
 
 Once we have defeated the terrorists, the next proposed mission is titled "Enter the enemy hideout." In this mission, we have more difficulty because there are a total of 4 stages. Unlike the previous level, this one takes place in a nighttime seaport and inside an industrial building.
