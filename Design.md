@@ -3,7 +3,9 @@
 ## Narrative Structure
 At the beginning of the game, we start with mission 1, titled "Purse the terrorists." Next, a map of the city is shown to us. On it, there are 3 yellow squares, and one of them is flashing. This indicates that the first 3 stages before the boss happen in each of the parcels shown. Additionally, the final boss of the mission is shown on the map.
 
-<img src="https://user-images.githubusercontent.com/120386255/222414816-f5cf7cf9-a470-4542-80b4-d9ae9898e2fa.jpg" width= "700px">
+
+<img src="https://user-images.githubusercontent.com/120386255/222414816-f5cf7cf9-a470-4542-80b4-d9ae9898e2fa.jpg" width= "500px">
+
 
 As we progress, we can observe that until we have rescued some hostages dressed in pink, we cannot finish the stage. When we reach stage 3, we face the boss, who will be waiting for us to fight.
 
