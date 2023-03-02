@@ -41,3 +41,24 @@ There are also icons on both sides of the high score, the name of the game (shin
 ### Typos
 ### Bars 
 ### Icons
+
+<table>
+<th>Skill</th>
+<tr>
+<td>
+
+![lightning](https://user-images.githubusercontent.com/92087408/222546713-75d8368a-bc41-438f-bde4-a296d4ff9029.png)
+</td>
+
+<td>
+![hurricane](https://user-images.githubusercontent.com/92087408/222547233-22edbcb8-ed4a-4aa7-a388-a6e55118c4b7.png)
+
+
+</td>
+
+<td>
+![Shadow clone](https://user-images.githubusercontent.com/92087408/222546763-7cca7e81-0a50-4585-b176-1003ae554515.png)
+
+</td>
+
+
