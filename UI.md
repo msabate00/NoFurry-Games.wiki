@@ -38,26 +38,34 @@ There are also icons on both sides of the high score, the name of the game (shin
 
 
 ## Spritesheet of all the UI elements
-### Typos
+### Font
+The way we get the Spritesheet is to go to the emulator and press F4 to get the desired font, then go to photoshop to remove the background color, and then remove the color other than the font.
+Finally, use the software to export each font individually as a picture.
+
+![捕获](https://user-images.githubusercontent.com/92087408/222560129-ef216b50-229c-4c10-81f7-87107259bf5d.PNG)
+![捕获2](https://user-images.githubusercontent.com/92087408/222561148-4f406395-51ec-4cb3-9d95-5a0aaf8d8796.PNG)
+![捕获3](https://user-images.githubusercontent.com/92087408/222561669-55fe9fff-6b8d-4f7c-83a4-e04dfb4010d7.PNG)
+
 ### Bars 
 ### Icons
 
 <table>
 <th>Skill</th>
-<tr>
 <td>
 
 ![lightning](https://user-images.githubusercontent.com/92087408/222546713-75d8368a-bc41-438f-bde4-a296d4ff9029.png)
 </td>
 
 <td>
-![hurricane](https://user-images.githubusercontent.com/92087408/222547233-22edbcb8-ed4a-4aa7-a388-a6e55118c4b7.png)
 
+![hurricane](https://user-images.githubusercontent.com/92087408/222547342-65783111-71bd-46a0-b5bc-51da5b4f8e40.png)
 
 </td>
 
 <td>
-![Shadow clone](https://user-images.githubusercontent.com/92087408/222546763-7cca7e81-0a50-4585-b176-1003ae554515.png)
+
+![Shadow clone](https://user-images.githubusercontent.com/92087408/222547426-efa9f11c-a60e-4f71-9d1f-524d3ac758d9.png)
+
 
 </td>
 
