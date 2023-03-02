@@ -230,7 +230,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 #### Explosive Spiderman
 
 <table>
-<tr><th>Walking Wall</th><th>Jumping</th><th>Dying/Attack</th></tr>
+<tr><th>Walking Wall</th><th>Jumping</th><th>Attack</th><th>Dying Wall</th><th>Dying Floor</th></tr>
 <tr>
 <td>
 
@@ -258,12 +258,31 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 ![muerte_salto](https://user-images.githubusercontent.com/71668554/222241619-277fd66f-f367-480f-9f7f-75488f0514ef.gif)<br>
 
 ![muerte_ataque_normal](https://user-images.githubusercontent.com/71668554/222241677-d3582905-4916-46e4-a4fe-904074a078ef.png)
-![muerte_pared](https://user-images.githubusercontent.com/71668554/222241684-397d0f89-b59b-4353-b456-b755f2c1512c.png)
 ![muerte_4_v2](https://user-images.githubusercontent.com/71668554/222241711-bfe038de-7e4b-4c89-9db0-54885e22a793.png)
 ![muerte_5](https://user-images.githubusercontent.com/71668554/222241713-1228a5e3-c5cd-4a88-a787-a73e9c1f713e.png)
 ![muerte_6](https://user-images.githubusercontent.com/71668554/222241716-9d15c804-5634-452f-b450-0f17ae1caf4d.png)
 ![muerte_2](https://user-images.githubusercontent.com/71668554/222241718-6b451930-565e-4524-b190-72d90f83e372.png)
 ![muerte_3](https://user-images.githubusercontent.com/71668554/222241721-c380f72b-b58e-4df2-acfb-a7ef1d7ffc07.png)
+
+</td>
+
+<td>
+
+![muerte_pared](https://user-images.githubusercontent.com/71668554/222504849-f66b7857-7c3c-4240-be5c-833539fea640.png)
+![muerte_4_v2](https://user-images.githubusercontent.com/71668554/222241711-bfe038de-7e4b-4c89-9db0-54885e22a793.png)
+![muerte_5](https://user-images.githubusercontent.com/71668554/222241713-1228a5e3-c5cd-4a88-a787-a73e9c1f713e.png)
+![muerte_6](https://user-images.githubusercontent.com/71668554/222241716-9d15c804-5634-452f-b450-0f17ae1caf4d.png)
+![muerte_2](https://user-images.githubusercontent.com/71668554/222241718-6b451930-565e-4524-b190-72d90f83e372.png)
+![muerte_3](https://user-images.githubusercontent.com/71668554/222241721-c380f72b-b58e-4df2-acfb-a7ef1d7ffc07.png)
+</td>
+
+<td>
+
+![muerte_suelo](https://user-images.githubusercontent.com/71668554/222505481-873f94c2-eca9-4837-9fd5-936168835d13.gif)<br>
+
+![muerte_suelo_1](https://user-images.githubusercontent.com/71668554/222505502-5d6dfd13-dab6-47c4-9f27-44a8600cbee5.png)
+![muerte_suelo_2](https://user-images.githubusercontent.com/71668554/222505504-1f9d7196-d099-47aa-bec2-1629c5a73543.png)
+![muerte_suelo_3](https://user-images.githubusercontent.com/71668554/222505505-84c4d3b5-be17-4997-80e0-ab4a6d6cf733.png)
 
 
 
