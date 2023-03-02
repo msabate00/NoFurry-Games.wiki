@@ -410,5 +410,18 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </td></tr>
 </table>
 
+<table>
+<tr><th>Level2</th></tr>
+<tr><td>
+
+
+![Nivel2_wide](https://user-images.githubusercontent.com/71668554/222516377-689f9731-a93b-45fd-8c33-09a4bdff46c2.png)<br>
+![Nivel1_wide_fondo_sin_color](https://user-images.githubusercontent.com/71668554/221668707-056ae823-8e29-4664-8ed7-f45c845d5984.png)<br>
+![Nivel2_wide_edificios_color](https://user-images.githubusercontent.com/71668554/222516403-fcb2d4af-cb67-4584-9ad3-bf2b650c5164.png)
+
+
+
+</td></tr>
+</table>
 
 
