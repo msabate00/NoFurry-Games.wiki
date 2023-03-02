@@ -35,6 +35,7 @@ There are also icons on both sides of the high score, the name of the game (shin
 
 
 ## HUD Analysis
+HUD Analysis is the method of conveying information about the user interface to the player Most of them are static
 
 
 ## Spritesheet of all the UI elements
