@@ -28,6 +28,7 @@ Below the middle is the keyboard. Players can choose different letters to form t
 
 
 ### High scores
+There are also icons on both sides of the high score, the name of the game (shinobi) is written on the top, in white and red fonts blink toggle, and the row below it is the information name of each column, in green fonts. Below is the leaderboard, the first place is in red font to highlight the position of the first place
 
 ![High Score](https://user-images.githubusercontent.com/92087408/222188672-11444e1d-bf20-4296-9dd9-e0633c3b1bbe.PNG)
 
