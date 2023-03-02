@@ -428,7 +428,8 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 <tr><th>LevelBoss</th></tr>
 <tr><td>
 
-![NivelBoss_wide_suelo](https://user-images.githubusercontent.com/71668554/222521735-c2c5dcf4-960b-420f-b16f-e34e00d0f49e.png)<br>
+![NivelBoss_wide_suelo_2](https://user-images.githubusercontent.com/71668554/222521977-52361160-e6fa-4129-bc44-388f77cec9c1.png)
+<br>
 ![NivelBoss_wide_fondo](https://user-images.githubusercontent.com/71668554/222521773-284e9253-d015-4845-96c9-d544c84cc658.png)<br>
 ![NivelBoss_wide_todo](https://user-images.githubusercontent.com/71668554/222521782-3820b4eb-19c8-4a4a-a36f-a85f98797d7b.png)<br>
 
