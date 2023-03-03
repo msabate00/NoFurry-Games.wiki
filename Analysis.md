@@ -1,7 +1,10 @@
-# Analysis
+# General Analysis
 
-## Genere, similar games, market positioning
+## Content's Table
 
-## Techinal profile: hardware used, original resolution, fps, etc.
+## Context
 
-## History ofthe game: Original creators, dates, hardware, history of versiones, etc
+## Technical Profile
+
+## History Of The game
+
