@@ -41,6 +41,8 @@ There would be up to 10 sequels. The first would come unofficially in 1989 with 
 
 In 1990 Cyber ​​Shinobi would appear exclusively for the Master System, being one of the worst video games in the saga. In 1991 The GG Shinobi would arrive, which would have its continuation in 1992 with The Silent Fury. 
 
+<img src="https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/shinobips2-3a.jpg" width= "400px">
+
 In 1993 Shinobi III: Return of the Ninja Master was released, the highest moment in the series, with a video game of less difficulty than the rest. The Sega Staurn would have its own version in 1995 with Shinobi Legions. 
 
 A new title would not arrive until 2002 with Shinobi, a version for PS2, debuting the series in a 3D environment. The last sequel published to date is Nightshade from 2004.
