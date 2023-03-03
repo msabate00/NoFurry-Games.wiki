@@ -1,6 +1,6 @@
 # NoFurry Games - Team
 
-(logo)
+<img src="https://drive.google.com/file/d/19fzbK-8SJvoYeEnnp-D_5d_qVhfEYf2m/view?usp=share_link" width= "500px">
 
 
 No Furry Games is a project team of the subject “Project I” in CITM University: Videogames Design & Developments degree. The first job of this team is to recreate the arcade game Shinobi using SDL.
