@@ -16,13 +16,13 @@ Shinobi consists of 5 phases divided into three or four levels each. In each lev
 ## Technical Profile
 Shinobi was released for arcades on the Sega System 16 board in 1987. 
 
-<img src="https://www.arcade-museum.com/images/109/1092152570.jpg" width= "200px">
-
 ### Sega System 16 
 
 The System 16 comes equipped with 128 KB of RAM stock, expandable to a maximum of 1 MB The system could be ordered with one or two double-density, one such floppy drive and a hard drive; or two hard drives The hard drives in question were not the conventional "Winchester"-style, enclosed-platter drives used by many other personal computers. This variant of hard drive was chosen for its compactness and ease of upgrading to drives accepting higher-capacity cartridges, which the company promised at a later date
 
 Shinobi was a major commercial success in arcades and became a blockbuster arcade hit in the United States, where it was the highest-grossing conversion kit of 1988 and one of the top five conversion kits of 1989. It was adapted by Sega to its Master System.
+
+<img src="https://www.arcade-museum.com/images/109/1092152570.jpg" width= "100px">
 
 
 ### Master System
