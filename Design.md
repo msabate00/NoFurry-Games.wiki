@@ -35,5 +35,16 @@ The fourth level takes place in a cave and introduces a new mechanic: the abilit
 The fifth and final level of Shinobi 1 takes place in a bamboo forest and features a boss battle against a powerful ninja. The level is challenging, with tight platforming sections and a range of enemies that require different strategies to defeat.
 
 ## Gameplay
+**Movement:** Joe can move left and right, jump, and crouch.
+
+**Attack:** Joe can attack enemies in various ways. He can throw _shurikens_ from a distance, perform a melee attack with his sword, or use his "ulti" technique to attack all enemies on the screen.
+
+**Jumping:** Jumping is an important mechanic in the game, as Joe must jump over obstacles, avoid traps, and deal with enemies that are in high places. 
+
+**Life and Magic:** Joe has a life counter and a magic counter. The life counter is shown in the upper left, and is depicted with Joe's heads. The magic counter is shown in the bottom right, and is represented by the object of the ulti.
+
+**Bosses:** Each level has a boss at the end, which is more powerful than normal enemies. Defeating the boss is necessary to advance to the next level.
+
+**Time Limit:** Each level has a time limit, and if the player does not complete it on time, they lose a life and must restart the level.
 
 ## Controls
