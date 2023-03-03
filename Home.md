@@ -3,18 +3,17 @@
 (logo)
 
 
-NoFurry Games is an on-going project working team due to "Projecte I" subject in CITM University: Videogames Design & Developments degree.
-Our current aim is to recreate an arcade videogame, called "SHINOBI" using SDL.
+No Furry Games is a project team of the subject “Project I” in CITM University: Videogames Design & Developments degree. The first job of this team is to recreate the arcade game Shinobi using SDL.
 
 
 
 ## Team members
 
-- Rafael Fernández. Github: [@ReifeyCode](https://github.com/ReifeyCode). Responsibility: ???
-- Guillem Montes. Github: [@Guillem257](https://github.com/Guillem257). Responsibility: ser furro
-- Eduard Garcia. Github: [@Eduuuuuuuuuuuu](https://github.com/Eduuuuuuuuuuuu). Responsibility: ???
-- Jiajie Lin. Github: [@Linjiajie2002](https://github.com/Linjiajie2002). Responsibility: ???
-- Martí Sabaté. Github: [@msabate00](https://github.com/msabate00). Responsibility: ???
+- Rafael Fernández. Github: [@ReifeyCode](https://github.com/ReifeyCode). Responsibility: Design
+- Guillem Montes. Github: [@Guillem257](https://github.com/Guillem257). Responsibility: General Analysis
+- Eduard Garcia. Github: [@Eduuuuuuuuuuuu](https://github.com/Eduuuuuuuuuuuu). Responsibility: Audio
+- Jiajie Lin. Github: [@Linjiajie2002](https://github.com/Linjiajie2002). Responsibility: UI
+- Martí Sabaté. Github: [@msabate00](https://github.com/msabate00). Responsibility: Code leader
 
 <img src="https://imagesw.pizap.com/a/621800458pizapw1677415303.jpg" width= "700px">
 
