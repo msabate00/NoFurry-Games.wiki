@@ -56,46 +56,42 @@ Finally, use the software to export each font individually as a picture.
 <table>
 <th>Skill</th>
 <td>
-
 ![lightning](https://user-images.githubusercontent.com/92087408/222546713-75d8368a-bc41-438f-bde4-a296d4ff9029.png)
 </td>
 
 <td>
-
 ![hurricane](https://user-images.githubusercontent.com/92087408/222547342-65783111-71bd-46a0-b5bc-51da5b4f8e40.png)
-
 </td>
 
 <td>
-
 ![Shadow clone](https://user-images.githubusercontent.com/92087408/222547426-efa9f11c-a60e-4f71-9d1f-524d3ac758d9.png)
-
-
 </td>
 
 
 <table>
 <th>Points</th>
 <td>
-
 ![bonues-200](https://user-images.githubusercontent.com/92087408/222776866-14ca2c69-5cfb-45e5-9575-396bd903e438.png)
-
-
 </td>
 
 <td>
-
 ![bonues-500](https://user-images.githubusercontent.com/92087408/222776884-792a5750-6194-42a1-ac56-88ff266bb40a.png)
-
-
 </td>
 
 <td>
-
 ![bonus_1000](https://user-images.githubusercontent.com/92087408/222777234-5e7c6aa0-e556-45ee-907c-a6f684d2c88b.png)
+</td>
 
 
 
+<table>
+<th>Other</th>
+<td>
+![go](https://user-images.githubusercontent.com/92087408/222778072-23d17c49-9101-4157-af8e-10773d05fb95.png)
+</td>
+
+<td>
+![pow](https://user-images.githubusercontent.com/92087408/222778089-4c19987e-6417-4cae-a520-6a1832d2328d.png)
 </td>
 
 
