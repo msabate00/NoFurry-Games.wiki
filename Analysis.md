@@ -16,14 +16,14 @@ Shinobi consists of 5 phases divided into three or four levels each. In each lev
 ## Technical Profile
 Shinobi was released for arcades on the Sega System 16 board in 1987. 
 
-###Sega System 16 
+### Sega System 16 
 
 The System 16 comes equipped with 128 KB of RAM stock, expandable to a maximum of 1 MB The system could be ordered with one or two double-density, one such floppy drive and a hard drive; or two hard drives The hard drives in question were not the conventional "Winchester"-style, enclosed-platter drives used by many other personal computers. This variant of hard drive was chosen for its compactness and ease of upgrading to drives accepting higher-capacity cartridges, which the company promised at a later date
 
 Shinobi was a major commercial success in arcades and became a blockbuster arcade hit in the United States, where it was the highest-grossing conversion kit of 1988 and one of the top five conversion kits of 1989. It was adapted by Sega to its Master System.
 
 
-###Master System
+### Master System
 
 The Master System is an 8-bit third-generation home video game console manufactured by Sega. It was originally a remodeled export version of the Sega Mark III, the third iteration of the SG-1000 series of consoles, which was released in Japan in 1985 and featured enhanced graphical capabilities over its predecessors.
 The Master System's main CPU is a Zilog Z80A, an 8-bit processor rated for 4 MHz, but runs at 3.58 MHz. It has 8 KB of ROM, 8 KB of RAM and 16 KB of video RAM. Video is provided through an RF switch and displays at a resolution of 256 × 192 pixels.
