@@ -30,5 +30,7 @@ Shinobi was a major commercial success in arcades and became a blockbuster arcad
 The Master System is an 8-bit third-generation home video game console manufactured by Sega. It was originally a remodeled export version of the Sega Mark III, the third iteration of the SG-1000 series of consoles, which was released in Japan in 1985 and featured enhanced graphical capabilities over its predecessors.
 The Master System's main CPU is a Zilog Z80A, an 8-bit processor rated for 4 MHz, but runs at 3.58 MHz. It has 8 KB of ROM, 8 KB of RAM and 16 KB of video RAM. Video is provided through an RF switch and displays at a resolution of 256 × 192 pixels.
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Sega-Master-System-Set.jpg/250px-Sega-Master-System-Set.jpg" width= "400px">
+
 ## History Of The game
 
