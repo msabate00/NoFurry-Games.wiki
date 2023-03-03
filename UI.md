@@ -4,9 +4,9 @@
 ### Intro
 When join the game, in the screen, a ninja is looking left and right in the center of the video.Afterwards, the name of the game (忍) will come to the middle and upper part in a swirling animation. At this time, the first screen is completed. In this screen, there are two The company's logo (SEGA) and the year the game was produced.
 
-There will always be a prompt in the center of the screen asking the user to insert coins, if the user does not insert coinsand, will start playing the screen in the game(Users can also insert coins when playing videos).
+There will always be a prompt in the center of the screen asking the player to insert coins, if the player does not insert coinsand, will start playing the screen in the game(Player can also insert coins when playing videos).
 
-If the video is finished playing and the user has not invested coins, it will be played again until the user inserts coins.
+If the video is finished playing and the player has not invested coins, it will be played again until the player inserts coins.
 ![Principal](https://user-images.githubusercontent.com/92087408/222180649-c757b2f7-bb58-4832-ac32-c0619d3c96f5.PNG)
 
 ![Modo1](https://user-images.githubusercontent.com/92087408/222188639-5d013434-5c00-4c5f-a285-cae0c024dc64.PNG)
@@ -46,13 +46,17 @@ The lower left corner is the task that the player needs to do, rescue the npc, i
 ### Font
 The way we get the Spritesheet is to go to the emulator and press F4 to get the desired font, then go to photoshop to remove the background color, and then remove the color other than the font.
 Finally, use the software to export each font individually as a picture.
+According to our needs, we have obtained five color fonts, and some color fonts that we cannot obtain from the simulator.
 
 ![捕获](https://user-images.githubusercontent.com/92087408/222560129-ef216b50-229c-4c10-81f7-87107259bf5d.PNG)
 ![捕获2](https://user-images.githubusercontent.com/92087408/222561148-4f406395-51ec-4cb3-9d95-5a0aaf8d8796.PNG)
 ![捕获3](https://user-images.githubusercontent.com/92087408/222561669-55fe9fff-6b8d-4f7c-83a4-e04dfb4010d7.PNG)
+
+Cutscene
+
  
 ### Icons
-
+Our character has three skills, each of which cleans up enemies that appear on the screen.
 <table>
 <th>Skill</th>
 <td>
