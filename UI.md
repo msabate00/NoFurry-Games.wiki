@@ -14,7 +14,7 @@ If the video is finished playing and the user has not invested coins, it will be
 ![Modo2](https://user-images.githubusercontent.com/92087408/222188659-1c62ecdd-206d-4632-a0f1-1011b1929594.PNG)
 
 ### End game
-After the player dies three times, two options will appear in the video center, a coin prompt and a time countdown, the two options are [1->continue playing], [2->end game], when the countdown ends, the player still If no choice is made, it will automatically choose to end the game
+After the player dies three times, two options will appear in the video center, a coin prompt and a time countdown, the two options are [1->continue playing], [2->end game], when the countdown ends, the player still If no choice is made, it will automatically choose to end the game.
 ![Select option](https://user-images.githubusercontent.com/92087408/222195302-0d5c284d-d0f4-45d3-bd80-beb7f0eb13a4.PNG)
 
 When the player chooses to end the game, the player is asked to choose his own name.
@@ -35,8 +35,12 @@ There are also icons on both sides of the high score, the name of the game (shin
 
 
 ## HUD Analysis
-HUD Analysis is the method of conveying information about the user interface to the player Most of them are static
+HUD Analysis is the method of conveying information about the user interface to the player Most of them are static.
 
+In the shinobi game, the upper left corner is the player [Display 1P], and the number of resurrection chances left below him will be displayed as the player's character avatar. If not, it will be the last time. The number of resurrections will be changed according to the coins thrown. The score on the right of the player is the player's score [display 0 at the beginning of the game], the right of the score is the highest Hihg Score [H1 100000], and next to it is the second player and his score [display 2P] [display 0 at the beginning of the game] , below 2P is the number of his resurrection.
+The lower left corner is the task that the player needs to do, rescue the npc, if there are four npc avatars, it means that there are still four npc to be rescued, the lower right corner is the remaining time and skills, different skills will have different patterns.
+
+![捕获4](https://user-images.githubusercontent.com/92087408/222772347-75b2c1e2-d498-418e-b8de-74a456c87a4a.PNG)
 
 ## Spritesheet of all the UI elements
 ### Font
