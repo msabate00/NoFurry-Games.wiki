@@ -23,7 +23,8 @@ No Furry Games is a project team of the subject “Project I” in CITM Universi
 
 ![Cover of videogame SHINOBI](https://i.blogs.es/7fdeb2/110409_shinobi/1366_2000.jpg)
 
-Shinobi (忍) is a side-scrolling hack-and-slash action game produced by Sega, originally released for arcades on the Sega System 16 board in 1987. The player controls ninja Joe Musashi, to stop the Zeed terrorist organization from kidnapping students of his clan.
+Shinobi is basically a horizontal scrolling action game, in which the player moves to the right while taking down the enemies in his path, using his shuriken, a ninjato, and special ninja magic. Also an important objective is to rescue the kidnapped ninja children
+
 
 <hr>
 
