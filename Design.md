@@ -56,7 +56,7 @@ A continuación, mostramos una tabla con los personajes y enemigos que toman acc
 <body>
 <!--StartFragment-->
 
-Character / Enemy | Description | Power
+Character / Enemy | Description
 -- | --
 Joe Musashi | The main character of the game, he is a highly skilled ninja with a variety of combat abilities and stealth techniques.
 Ken-oh | The first boss of the game, he is a huge warrior dressed in armor that makes him almost invulnerable to normal attacks.
