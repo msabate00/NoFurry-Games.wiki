@@ -1,5 +1,3 @@
-# General Analysis
-
 ## Content's Table
 - Context
 - Technical Profile
