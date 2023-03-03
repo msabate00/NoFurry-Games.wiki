@@ -50,7 +50,7 @@ The fifth and final level of Shinobi 1 takes place in a bamboo forest and featur
 **Time Limit:** Each level has a time limit, and if the player does not complete it on time, they lose a life and must restart the level.
 
 ### Enemies and power
-A continuación, mostramos una tabla con los personajes y enemigos que toman acción dentro del juego
+Now, we show a table with the characters and enemies that take action in the game
 
 <html>
 <body>
