@@ -15,7 +15,7 @@ No Furry Games is a project team of the subject “Project I” in CITM Universi
 - Jiajie Lin. Github: [@Linjiajie2002](https://github.com/Linjiajie2002). Responsibility: UI
 - Martí Sabaté. Github: [@msabate00](https://github.com/msabate00). Responsibility: Code leader
 
-<img src="https://imagesw.pizap.com/a/621800458pizapw1677415303.jpg" width= "500px">
+<img src="https://imagesw.pizap.com/a/621800458pizapw1677415303.jpg" width= "400px">
 
 
 
