@@ -50,8 +50,7 @@ Finally, use the software to export each font individually as a picture.
 ![捕获](https://user-images.githubusercontent.com/92087408/222560129-ef216b50-229c-4c10-81f7-87107259bf5d.PNG)
 ![捕获2](https://user-images.githubusercontent.com/92087408/222561148-4f406395-51ec-4cb3-9d95-5a0aaf8d8796.PNG)
 ![捕获3](https://user-images.githubusercontent.com/92087408/222561669-55fe9fff-6b8d-4f7c-83a4-e04dfb4010d7.PNG)
-
-### Bars 
+ 
 ### Icons
 
 <table>
@@ -73,5 +72,31 @@ Finally, use the software to export each font individually as a picture.
 
 
 </td>
+
+
+<table>
+<th>Points</th>
+<td>
+
+![bonues-200](https://user-images.githubusercontent.com/92087408/222776866-14ca2c69-5cfb-45e5-9575-396bd903e438.png)
+
+
+</td>
+
+<td>
+
+![bonues-500](https://user-images.githubusercontent.com/92087408/222776884-792a5750-6194-42a1-ac56-88ff266bb40a.png)
+
+
+</td>
+
+<td>
+
+![bonus_1000](https://user-images.githubusercontent.com/92087408/222777234-5e7c6aa0-e556-45ee-907c-a6f684d2c88b.png)
+
+
+
+</td>
+
 
 
