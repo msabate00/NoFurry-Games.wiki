@@ -36,7 +36,7 @@ The fifth and final level of Shinobi 1 takes place in a bamboo forest and featur
 
 ## Gameplay
 
-### MECHANICS
+### Mechanics
 **Movement:** Joe can move left and right, jump, and crouch.
 
 **Attack:** Joe can attack enemies in various ways. He can throw _shurikens_ from a distance, perform a melee attack with his sword, or use his "ulti" technique to attack all enemies on the screen.
@@ -49,6 +49,7 @@ The fifth and final level of Shinobi 1 takes place in a bamboo forest and featur
 
 **Time Limit:** Each level has a time limit, and if the player does not complete it on time, they lose a life and must restart the level.
 
+### Enemies and power
 A continuación, mostramos una tabla con los personajes y enemigos que toman acción dentro del juego
 
 <html>
@@ -62,10 +63,20 @@ Ken-oh | The first boss of the game, he is a huge warrior dressed in armor that 
 Black Turtle | A heavily armored enemy that requires multiple hits to defeat.
 Mandara | One of the bosses of the game, he is a giant with great physical strength and the ability to unleash shockwaves. 
 Lobster | An enemy with a large shield that makes him almost invulnerable to frontal attacks, but vulnerable to attacks from behind.
-Yamato | One of the final bosses of the game, he is a highly skilled and dangerous ninja who uses a variety of combat techniques. | Very high
-Masked Ninja | A highly skilled and agile ninja enemy, capable of throwing shurikens and performing acrobatic jumps. | High
+Yamato | One of the final bosses of the game, he is a highly skilled and dangerous ninja who uses a variety of combat techniques. 
+Masked Ninja | A highly skilled and agile ninja enemy, capable of throwing shurikens and performing acrobatic jumps.
+Generic minions | They attack melee.
+Hostage keeper | They are a kind of samurai that retains the hostages.
+Gunslinger | Attacks from a distance, with an average of 4 seconds between bullet and bullet.
+Spider-man | Climbs the walls and jumps on you to attack.
 
 <!--EndFragment-->
 </body>
 </html>
+
+### Bonus levels
+Bonus levels in Shinobi 1 are bonus levels that can be unlocked after completing certain stages in the game. These levels offer a different gameplay experience than the normal stages of the game and are primarily intended to provide an additional way to earn points to increase the player's score.
+
+**Bonus Stage**: In this level, the player controls Joe Musashi in a top-down, horizontally scrolling view as he attempts to hit enemies moving across the screen. Each enemy hit awards additional points, and the goal is to rack up as many points as possible before time runs out.
+
 ## Controls
