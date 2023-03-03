@@ -112,7 +112,6 @@ When the player completes the task of this level, a icon of "Go" will appear to 
 </td>
 
 
-When rescuing some hostages, the character will get a weapon upgrade. When the character gets this privilege, the following icon will appear。
 
 
 <table>
@@ -124,5 +123,6 @@ When rescuing some hostages, the character will get a weapon upgrade. When the c
 
 </td>
 
+When rescuing some hostages, the character will get a weapon upgrade. When the character gets this privilege, the following icon will appear.
 
 
