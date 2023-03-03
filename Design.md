@@ -35,6 +35,8 @@ The fourth level takes place in a cave and introduces a new mechanic: the abilit
 The fifth and final level of Shinobi 1 takes place in a bamboo forest and features a boss battle against a powerful ninja. The level is challenging, with tight platforming sections and a range of enemies that require different strategies to defeat.
 
 ## Gameplay
+
+### MECHANICS
 **Movement:** Joe can move left and right, jump, and crouch.
 
 **Attack:** Joe can attack enemies in various ways. He can throw _shurikens_ from a distance, perform a melee attack with his sword, or use his "ulti" technique to attack all enemies on the screen.
@@ -47,26 +49,21 @@ The fifth and final level of Shinobi 1 takes place in a bamboo forest and featur
 
 **Time Limit:** Each level has a time limit, and if the player does not complete it on time, they lose a life and must restart the level.
 
+A continuación, mostramos una tabla con los personajes y enemigos que toman acción dentro del juego
+
 <html>
 <body>
 <!--StartFragment-->
 
-Personaje / Enemigo | Descripción | Poder
--- | -- | --
-Joe Musashi | El personaje principal del juego, es un ninja altamente capacitado con una variedad de habilidades de combate y técnicas de sigilo. | Alto
-Ken-oh | El primer jefe del juego, es un enorme guerrero vestido con una armadura que lo hace casi invulnerable a los ataques normales. | Muy alto
-Black Turtle | Un enemigo fuertemente blindado que requiere múltiples golpes para ser derrotado. | Alto
-Shadow Dancer | Un enemigo ninja altamente capacitado con habilidades de sigilo y combate, y capaz de lanzar shurikens con precisión mortal. | Alto
-Mandara | Uno de los jefes del juego, es un gigante con una gran fuerza física y la capacidad de lanzar ondas de choque. | Muy alto
-Musashi Jr. | Un enemigo ninja muy rápido y ágil, pero no tan poderoso como algunos de los otros enemigos más grandes. | Medio
-Kama | Un enemigo fuertemente armado con una espada y una pistola, lo que lo hace peligroso a larga distancia. | Alto
-Lobster | Un enemigo con un gran escudo que lo hace casi invulnerable a los ataques frontales, pero vulnerable a los ataques por detrás. | Alto
-Yamato | Uno de los jefes finales del juego, es un ninja altamente capacitado y peligroso que usa una variedad de técnicas de combate. | Muy alto
-Masked Ninja | Un enemigo ninja altamente capacitado y ágil, capaz de lanzar shurikens y realizar saltos mortales. | Alto
-Round 1 Boss | El segundo jefe del juego, es un guerrero fuertemente armado con una lanza y una armadura. | Alto
-Round 2 Boss | El tercer jefe del juego, es un guerrero fuertemente armado con un hacha y una armadura. | Alto
-Round 3 Boss | El cuarto jefe del juego, es un guerrero fuertemente armado con una espada y una armadura. | Alto
-Round 4 Boss | El quinto y último jefe del juego, es un hechicero poderoso que puede lanzar hechizos mortales y convocar criaturas mágicas. | Muy alto
+Character / Enemy | Description | Power
+-- | --
+Joe Musashi | The main character of the game, he is a highly skilled ninja with a variety of combat abilities and stealth techniques.
+Ken-oh | The first boss of the game, he is a huge warrior dressed in armor that makes him almost invulnerable to normal attacks.
+Black Turtle | A heavily armored enemy that requires multiple hits to defeat.
+Mandara | One of the bosses of the game, he is a giant with great physical strength and the ability to unleash shockwaves. 
+Lobster | An enemy with a large shield that makes him almost invulnerable to frontal attacks, but vulnerable to attacks from behind.
+Yamato | One of the final bosses of the game, he is a highly skilled and dangerous ninja who uses a variety of combat techniques. | Very high
+Masked Ninja | A highly skilled and agile ninja enemy, capable of throwing shurikens and performing acrobatic jumps. | High
 
 <!--EndFragment-->
 </body>
