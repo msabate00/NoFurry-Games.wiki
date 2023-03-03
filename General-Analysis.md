@@ -47,4 +47,7 @@ In 1993 Shinobi III: Return of the Ninja Master was released, the highest moment
 
 A new title would not arrive until 2002 with Shinobi, a version for PS2, debuting the series in a 3D environment. The last sequel published to date is Nightshade from 2004.
 
-<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fxtremeretro.com%2Fninja-gaiden-6%2F&psig=AOvVaw2cryCTcq4snFwUKvZ-3336&ust=1677947894565000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCJCo5JOZwP0CFQAAAAAdAAAAABAc" width= "400px">
+
+
+
+<img src="https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/shinobips2-3a.jpg" width= "400px">
