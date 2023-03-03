@@ -78,6 +78,7 @@ Our character has three skills, each of which cleans up enemies that appear on t
 </td>
 
 
+When rescuing hostages, you will get a lot of points, and it will appear in the following forms
 <table>
 <th>Points</th>
 <td>
@@ -99,14 +100,19 @@ Our character has three skills, each of which cleans up enemies that appear on t
 </td>
 
 
-
+When the player completes the task of this level, a icon of "Go" will appear to tell the player that they can enter the next level.
 <table>
-<th>Other</th>
+<th>Go</th>
 <td>
 
 ![go](https://user-images.githubusercontent.com/92087408/222778072-23d17c49-9101-4157-af8e-10773d05fb95.png)
 
 </td>
+
+
+When rescuing some hostages, the character will get a weapon upgrade. When the character gets this privilege, the following icon will appear。
+<table>
+<th>Pow</th>
 
 <td>
 
