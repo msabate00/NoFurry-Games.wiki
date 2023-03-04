@@ -392,6 +392,26 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </table>
 
 
+#### Boss1
+
+<table>
+<tr>
+<th>idle</th><th>Attack 1</th><th>Attack 2</th><th>Dying</th><th>Head</th><th>Torso</th><th>Legs</th><th>Proyectile</th>
+</tr>
+<tr>
+<td>
+
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+
+
+
+
 ## Level art
 
 
