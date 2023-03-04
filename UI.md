@@ -52,6 +52,18 @@ According to our needs, we have obtained five color fonts, and some color fonts 
 ![捕获2](https://user-images.githubusercontent.com/92087408/222561148-4f406395-51ec-4cb3-9d95-5a0aaf8d8796.PNG)
 ![捕获3](https://user-images.githubusercontent.com/92087408/222561669-55fe9fff-6b8d-4f7c-83a4-e04dfb4010d7.PNG)
 
+Font color display:
+
+
+![Rojo1V_85](https://user-images.githubusercontent.com/92087408/222908690-63a1b2f7-ee3a-4d82-8d78-b573cf025752.png)
+![Rojo1V_66](https://user-images.githubusercontent.com/92087408/222908757-4aebb756-b4d0-4817-8ddd-a648d60dc33b.png)
+![Rojo1V_65](https://user-images.githubusercontent.com/92087408/222910146-59be8e9d-2e55-4178-9f77-6d1490611fa8.png)
+![Azul1_61](https://user-images.githubusercontent.com/92087408/222908938-481c2e0a-ee54-477f-9585-c37ceeab4d1e.png)
+![Azul1_60](https://user-images.githubusercontent.com/92087408/222909456-2217b0ae-3811-495c-b039-050f444e0e1f.png)
+![Ama1_75](https://user-images.githubusercontent.com/92087408/222909556-781030b5-4834-479d-88c6-47e6e53b61a2.png)
+![Nar1_65](https://user-images.githubusercontent.com/92087408/222909611-24d99c2e-4bed-4321-bb7d-546adb3f9c27.png)
+
+
 
 The following are some fonts that can only be obtained because the corresponding colors cannot be found.
 
