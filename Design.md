@@ -30,7 +30,7 @@ The second level of Shinobi 1 takes place in a cityscape, which introduces more 
 
 The third level is set in an industrial area and features a boss battle against a helicopter. This level is notably more difficult than the previous levels, with challenging platforming sections and enemies that require precise timing and strategy to defeat.
 
-The fourth level takes place in a cave and introduces a new mechanic: the ability to turn invisible. This adds a new layer of strategy to the gameplay, as the player must time their invisibility carefully to avoid enemy attacks and navigate through the level.
+The fourth level takes place in a cave.
 
 The fifth and final level of Shinobi 1 takes place in a bamboo forest and features a boss battle against a powerful ninja. The level is challenging, with tight platforming sections and a range of enemies that require different strategies to defeat.
 
