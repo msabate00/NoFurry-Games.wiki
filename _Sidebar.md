@@ -24,7 +24,7 @@
 [Mood Analysis](https://github.com/msabate00/NoFurry-Games/wiki/Art#mood-analysis)</li>
 <li>
 
-[Sprites](https://github.com/msabate00/NoFurry-Games/wiki/Art#sprites)</li>
+[Sprites](https://github.com/msabate00/NoFurry-Games/wiki/Art#sprites)<ul>
 <li>
 
 [Obtaining sprites](https://github.com/msabate00/NoFurry-Games/wiki/Art#obtaining-sprites)</li>
@@ -40,6 +40,8 @@
 <li>
 
 [Others](https://github.com/msabate00/NoFurry-Games/wiki/Art#others)</li>
+</ul>
+</li>
 </ul>
 </li>
 
