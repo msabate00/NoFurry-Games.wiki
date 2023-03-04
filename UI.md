@@ -52,7 +52,15 @@ According to our needs, we have obtained five color fonts, and some color fonts 
 ![捕获2](https://user-images.githubusercontent.com/92087408/222561148-4f406395-51ec-4cb3-9d95-5a0aaf8d8796.PNG)
 ![捕获3](https://user-images.githubusercontent.com/92087408/222561669-55fe9fff-6b8d-4f7c-83a4-e04dfb4010d7.PNG)
 
-Cutscene
+### Cutscene
+When the player enters the game or completes the current task and enters the next scene, the Cutscene will appear, and the Cutscene will change as the game progresses.
+
+Cutscene is a wanted warrant. In the upper left corner of the picture is a picture of the boss, next to his file number and name, and a map below. The map has several squares. Each red represents the completed area, and the yellow represents the area that has not yet been reached. Flashing red and white represent the regions that need to pass through now. When the boss is successfully defeated, an orange seal (済) will be stamped on the upper left of the wanted notice.
+
+when entering the game
+
+
+![AlJefe_Rojo](https://user-images.githubusercontent.com/92087408/222904347-69d5cdbb-0902-464b-9e73-3147fe347006.png)
 
  
 ### Icons
