@@ -79,6 +79,8 @@ Bonus levels in Shinobi 1 are bonus levels that can be unlocked after completing
 
 **Bonus Stage**: In this level, the player controls Joe Musashi in a top-down, horizontally scrolling view as he attempts to hit enemies moving across the screen. Each enemy hit awards additional points, and the goal is to rack up as many points as possible before time runs out.
 
+<img src="https://i.ytimg.com/vi/JNxXlbrg1z0/maxresdefault.jpg" width= "500px">
+
 ## Controls
 All controls listed below are configured for the mame emulator. We do not guarantee that the controls will be the same on other emulators.
 
