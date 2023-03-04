@@ -1,37 +1,37 @@
 # NoFurry Games - Shinobi
 
 
-* Introduction
-   * Team
-   * Shinobi
-   * References
-* Art
-   * Mood Analysis
-   * Sprites
-      * Obtaining Sprites
-      * Player
-      * Enemies level 1
-      * Enemies level 2
-      * Others
-   * Level art
-* Audio
-   * Music
-   * FX
-   * Files
-* Design
-   * Narrative Structure
-   * Analysis of each level
-   * Gameplay
-      * Mechanics
-      * Enemies and power
-      * Bonus levels
-   * Controls
-* General Analysis
-   * Context
-   * Technical Profile
-   * History of the Game
-* UI
-   * Workflow of Menus
-   * HUD Analysis
-   * UI Elements
+* [Introduction](https://github.com/msabate00/NoFurry-Games/wiki)
+   * [Team](https://github.com/msabate00/NoFurry-Games/wiki#nofurry-games---team)
+   * [Shinobi](https://github.com/msabate00/NoFurry-Games/wiki#shinobi)
+   * [References](https://github.com/msabate00/NoFurry-Games/wiki#references)
+* [Art](https://github.com/msabate00/NoFurry-Games/wiki/Art)
+   * [Mood Analysis](https://github.com/msabate00/NoFurry-Games/wiki/Art#mood-analysis)
+   * [Sprites](https://github.com/msabate00/NoFurry-Games/wiki/Art#sprites)
+      * [Obtaining Sprites](https://github.com/msabate00/NoFurry-Games/wiki/Art#obtaining-sprites)
+      * [Player](https://github.com/msabate00/NoFurry-Games/wiki/Art#player)
+      * [Enemies level 1](https://github.com/msabate00/NoFurry-Games/wiki/Art#enemies-level-1)
+      * [Enemies level 2](https://github.com/msabate00/NoFurry-Games/wiki/Art#enemies-level-2)
+      * [Others](https://github.com/msabate00/NoFurry-Games/wiki/Art#others)
+   * [Level art](https://github.com/msabate00/NoFurry-Games/wiki/Art#level-art)
+* [Audio](https://github.com/msabate00/NoFurry-Games/wiki/Audio)
+   * [Music](https://github.com/msabate00/NoFurry-Games/wiki/Audio#music)
+   * [FX](https://github.com/msabate00/NoFurry-Games/wiki/Audio#fx)
+   * [Files](https://github.com/msabate00/NoFurry-Games/wiki/Audio#files)
+* [Design](https://github.com/msabate00/NoFurry-Games/wiki/Design)
+   * [Narrative Structure](https://github.com/msabate00/NoFurry-Games/wiki/Design#narrative-structure)
+   * [Analysis of each level](https://github.com/msabate00/NoFurry-Games/wiki/Design#analysis-of-each-level)
+   * [Gameplay](https://github.com/msabate00/NoFurry-Games/wiki/Design#gameplay)
+      * [Mechanics](https://github.com/msabate00/NoFurry-Games/wiki/Design#mechanics)
+      * [Enemies and power](https://github.com/msabate00/NoFurry-Games/wiki/Design#enemies-and-power)
+      * [Bonus levels](https://github.com/msabate00/NoFurry-Games/wiki/Design#bonus-levels)
+   * [Controls](https://github.com/msabate00/NoFurry-Games/wiki/Design#controls)
+* [General Analysis](https://github.com/msabate00/NoFurry-Games/wiki/General-Analysis)
+   * [Context](https://github.com/msabate00/NoFurry-Games/wiki/General-Analysis#context)
+   * [Technical Profile](https://github.com/msabate00/NoFurry-Games/wiki/General-Analysis#technical-profile)
+   * [History of the Game](https://github.com/msabate00/NoFurry-Games/wiki/General-Analysis#history-of-the-game)
+* [UI](https://github.com/msabate00/NoFurry-Games/wiki/UI)
+   * [Workflow of Menus](https://github.com/msabate00/NoFurry-Games/wiki/UI#workflow-of-menus)
+   * [HUD Analysis](https://github.com/msabate00/NoFurry-Games/wiki/UI#hud-analysis)
+   * [UI Elements](https://github.com/msabate00/NoFurry-Games/wiki/UI#spritesheet-of-all-the-ui-elements)
 
