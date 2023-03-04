@@ -115,19 +115,23 @@ Our character has three skills, each of which cleans up enemies that appear on t
 <th>Skill</th>
 <td>
 
-![lightning](https://user-images.githubusercontent.com/92087408/222546713-75d8368a-bc41-438f-bde4-a296d4ff9029.png)
+![Verde](https://user-images.githubusercontent.com/92087408/222907659-eded802a-e974-4674-9aa5-bd8b7617fb90.png)
+
 
 </td>
 
 <td>
 
-![hurricane](https://user-images.githubusercontent.com/92087408/222547342-65783111-71bd-46a0-b5bc-51da5b4f8e40.png)
+![Azul](https://user-images.githubusercontent.com/92087408/222907665-1359474f-6bf2-444b-9b53-27181f6f6feb.png)
+
 
 </td>
 
 <td>
 
-![Shadow clone](https://user-images.githubusercontent.com/92087408/222547426-efa9f11c-a60e-4f71-9d1f-524d3ac758d9.png)
+
+![Rojo](https://user-images.githubusercontent.com/92087408/222907675-c2f6cb6c-b139-4f75-a4b1-cbd81d00baa8.png)
+
 
 </td>
 
@@ -188,7 +192,8 @@ When rescuing some hostages, the character will get a weapon upgrade. When the c
 <td>
 
 
-![vida](https://user-images.githubusercontent.com/92087408/222905932-1b54ee7b-498a-41c3-932b-0da48834d532.png)
+![vida](https://user-images.githubusercontent.com/92087408/222907688-9a1bed9e-379d-49a1-a0af-2976f3b5bd53.png)
+
 
 
 </td>
@@ -202,7 +207,8 @@ This icon represents the number of remaining resurrections of the player, and it
 
 <td>
 
-![rescate](https://user-images.githubusercontent.com/92087408/222905924-b37ca30a-36f7-4acb-b026-34dd95445cdb.png)
+![rescate](https://user-images.githubusercontent.com/92087408/222907695-2c5f0e3b-40d1-472a-82e2-077ae1c1924f.png)
+
 
 
 </td>
@@ -217,14 +223,15 @@ This indicates the remaining hostages that need to be rescued, which appear on t
 <td>
 
 
-![Azul1_103](https://user-images.githubusercontent.com/92087408/222906043-07bce0b4-c0d8-453f-b45e-48fc7b5f892c.png)
-![Azul1_102](https://user-images.githubusercontent.com/92087408/222906049-85030a5f-fbf8-41b9-a970-22ca7ea699de.png)
-![Azul1_101](https://user-images.githubusercontent.com/92087408/222906055-80ded9dd-7b02-4993-bf2a-1ffb183f8f90.png)
-![Azul1_101](https://user-images.githubusercontent.com/92087408/222906055-80ded9dd-7b02-4993-bf2a-1ffb183f8f90.png)
+![Azul1_103](https://user-images.githubusercontent.com/92087408/222907787-3877e049-1546-4ffc-b787-55204c23b4e0.png)
+![Azul1_102](https://user-images.githubusercontent.com/92087408/222907792-97d2201b-fdf0-4895-8f23-3c84deb46fa3.png)
+![Azul1_101](https://user-images.githubusercontent.com/92087408/222907794-fe9573cf-d5ad-4dd0-a4a5-c42c9a6fbe7e.png)
+![Azul1_101](https://user-images.githubusercontent.com/92087408/222907796-8ece05d6-95a7-4394-b83a-ed308b759805.png)
 
-![Azul1_100](https://user-images.githubusercontent.com/92087408/222906071-2a3556a9-436b-4b68-9b8c-7fcd1a1784c6.png)
-![Azul1_102](https://user-images.githubusercontent.com/92087408/222906076-3e1a9b8a-b98f-4128-88c0-aacf23c689ac.png)
-![Azul1_99](https://user-images.githubusercontent.com/92087408/222906077-f9629f47-0658-41e2-bcbb-7144831cfd71.png)
+
+![Azul1_100](https://user-images.githubusercontent.com/92087408/222907834-44c6775f-211d-4f90-9b20-df72838aab71.png)
+![Azul1_102](https://user-images.githubusercontent.com/92087408/222907838-0a301ca7-d151-49cd-981c-15c1b0c54c76.png)
+![Azul1_99](https://user-images.githubusercontent.com/92087408/222907842-e39eb447-b0ca-4347-a3bd-1f6b91de9cb7.png)
 
 </td>
 
@@ -236,7 +243,8 @@ This font will appear when Boss appears.
 <th>Boss life</th>
 <td>
 
-![Azul1_98](https://user-images.githubusercontent.com/92087408/222906185-6e098ec9-0250-475d-8476-a7e675819412.png)
+![Azul1_98](https://user-images.githubusercontent.com/92087408/222907856-6504e068-8667-452e-8c05-d2ec0d635f73.png)
+
 
 </td>
 
