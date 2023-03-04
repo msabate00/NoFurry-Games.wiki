@@ -82,7 +82,7 @@ When the second level is completed, enter the third level(red and white flashing
 ![AlJefe_Blanco_0](https://user-images.githubusercontent.com/92087408/222904747-8d38c7b4-80de-4955-b75a-45bec36a49b6.png)
 
 
-When defeating the boss
+When defeating the boss.
 
 
 ![JefeDerrotado_0](https://user-images.githubusercontent.com/92087408/222904813-a9c3c272-05e7-4f2f-a498-da768d621777.png)
@@ -208,7 +208,7 @@ This indicates the remaining hostages that need to be rescued, which appear on t
 
 </td>
 
-This font will appear when Boss appears
+This font will appear when Boss appears.
 
 
 
