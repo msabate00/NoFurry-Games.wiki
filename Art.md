@@ -471,15 +471,17 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 <td>
 
-![proyectil_7](https://user-images.githubusercontent.com/71668554/222910457-7fde1288-296c-444a-93ab-b6c1bc7a8508.png)
-![proyectil_8](https://user-images.githubusercontent.com/71668554/222910459-b3871523-91b7-434a-b535-48219e329b83.png)
-![proyectil_9](https://user-images.githubusercontent.com/71668554/222910461-e413ccaa-8757-4530-8e3b-4947310e13cd.png)
+![proyectil](https://user-images.githubusercontent.com/71668554/222911416-66f26716-ff72-4511-a232-4345248c99f0.gif)<br>
+
 ![proyectil_1](https://user-images.githubusercontent.com/71668554/222910463-7f4e95df-3602-4563-86e6-ca2fd73e8568.png)
 ![proyectil_2](https://user-images.githubusercontent.com/71668554/222910467-1f2b278b-544b-4f5a-a733-36165557b652.png)
 ![proyectil_3](https://user-images.githubusercontent.com/71668554/222910470-108ef83a-33ea-436d-bee8-1f8eec3a2357.png)
 ![proyectil_4](https://user-images.githubusercontent.com/71668554/222910472-d1df4a87-bce8-44c4-871d-04ba20ce7237.png)
 ![proyectil_5](https://user-images.githubusercontent.com/71668554/222910474-71fed362-ec10-4ddc-a05e-59363a25e036.png)
 ![proyectil_6](https://user-images.githubusercontent.com/71668554/222910477-03c5f5bb-3dc8-4ec2-bf32-68b36aa8bb0b.png)
+![proyectil_7](https://user-images.githubusercontent.com/71668554/222910457-7fde1288-296c-444a-93ab-b6c1bc7a8508.png)
+![proyectil_8](https://user-images.githubusercontent.com/71668554/222910459-b3871523-91b7-434a-b535-48219e329b83.png)
+![proyectil_9](https://user-images.githubusercontent.com/71668554/222910461-e413ccaa-8757-4530-8e3b-4947310e13cd.png)
 
 
 </td>
