@@ -42,13 +42,19 @@
 [Others](https://github.com/msabate00/NoFurry-Games/wiki/Art#others)</li>
 </ul>
 </li>
-</ul>
-</li>
 
 <li>
 
 [Level art](https://github.com/msabate00/NoFurry-Games/wiki/Art#level-art)
 </li>
+
+</ul>
+
+
+
+</li>
+
+
 
 
 </ul>
