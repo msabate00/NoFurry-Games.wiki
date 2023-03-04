@@ -87,7 +87,16 @@ Bonus levels in Shinobi 1 are bonus levels that can be unlocked after completing
 
 Key | Function
 -- | --
-Joe Musashi | The main character of the game, he is a highly skilled ninja with a variety of combat abilities and stealth techniques.
+CTRL | Attack (shuriken throwing, punching, katana or gun).
+ALT | Jump.
+SPACE BAR | Activate super-power (ulti).
+UP ARROW | Look up for jumping in upper zones.
+DOWN ARROW | Crouch.
+RIGHT ARROW | Move to the right.
+LEFT ARROW | Move to the left.
+5 | In the "mame" emulator, we use this key to introduce credits.
+1 | In the "mame" emulator, we use this key to start playing.
+
 
 <!--EndFragment-->
 </body>
