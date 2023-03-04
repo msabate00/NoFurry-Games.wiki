@@ -162,3 +162,29 @@ When the player completes the task of this level, a icon of "Go" will appear to 
 When rescuing some hostages, the character will get a weapon upgrade. When the character gets this privilege, the following icon will appear.
 
 
+<table>
+<th>Player life</th>
+
+<td>
+
+
+![vida](https://user-images.githubusercontent.com/92087408/222905932-1b54ee7b-498a-41c3-932b-0da48834d532.png)
+
+
+</td>
+
+This icon represents the number of remaining resurrections of the player, and it appears below 1P or 2P. If there is no such icon, it means that the current life is the last time.
+
+
+
+<table>
+<th>Hostage</th>
+
+<td>
+
+![rescate](https://user-images.githubusercontent.com/92087408/222905924-b37ca30a-36f7-4acb-b026-34dd95445cdb.png)
+
+
+</td>
+
+This indicates the remaining hostages that need to be rescued, which appear on the lower right. If there are four such icons, it means that there are still four hostages to be rescued.
