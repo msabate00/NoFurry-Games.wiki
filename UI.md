@@ -188,3 +188,37 @@ This icon represents the number of remaining resurrections of the player, and it
 </td>
 
 This indicates the remaining hostages that need to be rescued, which appear on the lower right. If there are four such icons, it means that there are still four hostages to be rescued.
+
+
+
+<table>
+<th>Boss</th>
+
+<td>
+
+
+![Azul1_103](https://user-images.githubusercontent.com/92087408/222906043-07bce0b4-c0d8-453f-b45e-48fc7b5f892c.png)
+![Azul1_102](https://user-images.githubusercontent.com/92087408/222906049-85030a5f-fbf8-41b9-a970-22ca7ea699de.png)
+![Azul1_101](https://user-images.githubusercontent.com/92087408/222906055-80ded9dd-7b02-4993-bf2a-1ffb183f8f90.png)
+![Azul1_101](https://user-images.githubusercontent.com/92087408/222906055-80ded9dd-7b02-4993-bf2a-1ffb183f8f90.png)
+
+![Azul1_100](https://user-images.githubusercontent.com/92087408/222906071-2a3556a9-436b-4b68-9b8c-7fcd1a1784c6.png)
+![Azul1_102](https://user-images.githubusercontent.com/92087408/222906076-3e1a9b8a-b98f-4128-88c0-aacf23c689ac.png)
+![Azul1_99](https://user-images.githubusercontent.com/92087408/222906077-f9629f47-0658-41e2-bcbb-7144831cfd71.png)
+
+</td>
+
+This font will appear when Boss appears
+
+
+
+<table>
+<th>Boss life</th>
+<td>
+
+![Azul1_98](https://user-images.githubusercontent.com/92087408/222906185-6e098ec9-0250-475d-8476-a7e675819412.png)
+
+</td>
+
+
+When the Boss appears, the Boss HP will be displayed. When the player attacks the Boss until the icon disappears, it means that the Boss has been defeated.
