@@ -57,10 +57,27 @@ When the player enters the game or completes the current task and enters the nex
 
 Cutscene is a wanted warrant. In the upper left corner of the picture is a picture of the boss, next to his file number and name, and a map below. The map has several squares. Each red represents the completed area, and the yellow represents the area that has not yet been reached. Flashing red and white represent the regions that need to pass through now. When the boss is successfully defeated, an orange seal (済) will be stamped on the upper left of the wanted notice.
 
-when entering the game
+When entering the game(red and white flashing).
 
 
-![AlJefe_Rojo](https://user-images.githubusercontent.com/92087408/222904347-69d5cdbb-0902-464b-9e73-3147fe347006.png)
+![AlNivel1_Rojo_0](https://user-images.githubusercontent.com/92087408/222904630-cb266cdb-a6a6-472f-8f60-f3562dc76e59.png)
+![AlNivel1_Blanco_0](https://user-images.githubusercontent.com/92087408/222904596-b67d7f73-baf1-48e2-8416-65c822d86581.png)
+
+
+
+When the first level is completed, enter the second level(red and white flashing).
+![AlNivel2_Rojo_0](https://user-images.githubusercontent.com/92087408/222904707-2082fb67-b6a0-46d9-bab7-f25f142e8ef7.png)
+![AlNivel2_Blanco_0](https://user-images.githubusercontent.com/92087408/222904708-9ec4d7e1-5eed-4955-8e70-501c2e8215fc.png)
+
+
+When the second level is completed, enter the third level(red and white flashing).
+![AlJefe_Rojo_0](https://user-images.githubusercontent.com/92087408/222904750-8c7a6d36-4a42-4d24-9453-4ced545b9eba.png)
+![AlJefe_Blanco_0](https://user-images.githubusercontent.com/92087408/222904747-8d38c7b4-80de-4955-b75a-45bec36a49b6.png)
+
+
+when defeating the boss
+![JefeDerrotado_0](https://user-images.githubusercontent.com/92087408/222904813-a9c3c272-05e7-4f2f-a498-da768d621777.png)
+
 
  
 ### Icons
