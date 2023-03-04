@@ -28,9 +28,27 @@
 <li>
 
 [Obtaining sprites](https://github.com/msabate00/NoFurry-Games/wiki/Art#obtaining-sprites)</li>
+<li>
 
+[Player](https://github.com/msabate00/NoFurry-Games/wiki/Art#player)</li>
+<li>
+
+[Enemies level 1](https://github.com/msabate00/NoFurry-Games/wiki/Art#enemies-level-1)</li>
+<li>
+
+[Enemies level 2](https://github.com/msabate00/NoFurry-Games/wiki/Art#enemies-level-2)</li>
+<li>
+
+[Others](https://github.com/msabate00/NoFurry-Games/wiki/Art#others)</li>
 </ul>
 </li>
+
+<li>
+
+[Level art](https://github.com/msabate00/NoFurry-Games/wiki/Art#level-art)
+</li>
+
+
 </ul>
 
 
