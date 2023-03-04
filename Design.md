@@ -34,6 +34,8 @@ The fourth level takes place in a cave and introduces a new mechanic: the abilit
 
 The fifth and final level of Shinobi 1 takes place in a bamboo forest and features a boss battle against a powerful ninja. The level is challenging, with tight platforming sections and a range of enemies that require different strategies to defeat.
 
+<img src="https://i.ytimg.com/vi/2ZmON7nD4yM/maxresdefault.jpg" width= "500px">
+
 ## Gameplay
 
 ### Mechanics
