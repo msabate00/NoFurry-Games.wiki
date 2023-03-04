@@ -227,8 +227,7 @@ This indicates the remaining hostages that need to be rescued, which appear on t
 ![Azul1_102](https://user-images.githubusercontent.com/92087408/222907792-97d2201b-fdf0-4895-8f23-3c84deb46fa3.png)
 ![Azul1_101](https://user-images.githubusercontent.com/92087408/222907794-fe9573cf-d5ad-4dd0-a4a5-c42c9a6fbe7e.png)
 ![Azul1_101](https://user-images.githubusercontent.com/92087408/222907796-8ece05d6-95a7-4394-b83a-ed308b759805.png)
-
-
+&nbsp;
 ![Azul1_100](https://user-images.githubusercontent.com/92087408/222907834-44c6775f-211d-4f90-9b20-df72838aab71.png)
 ![Azul1_102](https://user-images.githubusercontent.com/92087408/222907838-0a301ca7-d151-49cd-981c-15c1b0c54c76.png)
 ![Azul1_99](https://user-images.githubusercontent.com/92087408/222907842-e39eb447-b0ca-4347-a3bd-1f6b91de9cb7.png)
