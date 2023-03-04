@@ -396,7 +396,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 <table>
 <tr>
-<th>idle</th><th>Attack</th><th>Walking</th><th>Taking Damage</th><th>Dying</th><th>Head</th><th>Torso</th><th>Legs</th><th>Proyectile</th>
+<th>idle__</th><th>Attack</th><th>Walking</th><th>Taking Damage</th><th>Dying</th><th>Head</th><th>Torso</th><th>Legs</th><th>Proyectile</th>
 </tr>
 <tr>
 <td>
