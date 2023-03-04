@@ -52,6 +52,26 @@ According to our needs, we have obtained five color fonts, and some color fonts 
 ![捕获2](https://user-images.githubusercontent.com/92087408/222561148-4f406395-51ec-4cb3-9d95-5a0aaf8d8796.PNG)
 ![捕获3](https://user-images.githubusercontent.com/92087408/222561669-55fe9fff-6b8d-4f7c-83a4-e04dfb4010d7.PNG)
 
+
+The following are some fonts that can only be obtained because the corresponding colors cannot be found.
+
+
+
+
+![High ScoreFont_0](https://user-images.githubusercontent.com/92087408/222907053-4f509b24-804a-4170-8a56-ecbadd5c01bf.png)
+
+
+
+
+
+![Azul1_100](https://user-images.githubusercontent.com/92087408/222907063-2f1df661-b6b0-43fb-8265-304f5fb6382a.png)
+![Azul1_101](https://user-images.githubusercontent.com/92087408/222907065-17cf5bf0-992b-4ea8-89f0-3e97b3b02d3d.png)
+![Azul1_102](https://user-images.githubusercontent.com/92087408/222907066-c8d98200-2353-4b48-9660-db9dd9ed460f.png)
+![Azul1_103](https://user-images.githubusercontent.com/92087408/222907068-dfe38e78-9f52-4d48-b5e8-c874b5ebd5e2.png)
+![Azul1_99](https://user-images.githubusercontent.com/92087408/222907069-4bdb9399-0b6c-4a7d-8a99-eb1e74059792.png)
+
+
+
 ### Cutscene
 When the player enters the game or completes the current task and enters the next scene, the Cutscene will appear, and the Cutscene will change as the game progresses.
 
