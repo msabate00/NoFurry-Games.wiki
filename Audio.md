@@ -14,7 +14,6 @@ In this section, we are going to put all the background songs that are in the di
 
 ![LEVEL 1](https://user-images.githubusercontent.com/125254483/222981605-76b2ff0e-76d8-47cc-8317-f2c23dd33121.png)
 
-
 </td>
 </tr>
 <tr>
@@ -138,7 +137,7 @@ IMAGEN
 
 </td><td>
 
-
+![DAÑO NO DISPARO](https://user-images.githubusercontent.com/125254483/222982695-2905a9aa-8dfb-4eb0-a98c-09f7b45db5a0.png)
 
 </td>
 </tr>
@@ -161,7 +160,6 @@ IMAGEN
 
 ![SALTO](https://user-images.githubusercontent.com/125254483/222982160-3c28cdc8-afdb-4723-ace3-bdfab68ca8b0.png)
 
-
 </td>
 </tr>
 <tr>
@@ -173,7 +171,6 @@ IMAGEN
 
 ![SALO ALTO](https://user-images.githubusercontent.com/125254483/222982165-884c1a48-80e0-477d-955f-d1477f303618.png)
 
-
 </td>
 </tr>
 <tr>
@@ -182,7 +179,7 @@ IMAGEN
 [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
 </td><td>
 
-IMAGEN
+![221435863-89a239a5-b9e6-45f2-b70-875352edcc50](https://user-images.githubusercontent.com/125254483/222982770-46999838-6aa0-43ce-ba63-8232a831db94.png)
 
 </td>
 </tr>
@@ -227,7 +224,6 @@ IMAGEN
 </td><td>
 
 ![221958247-e8ac8653-8e39-41d5-830b-ba0e49a3398f](https://user-images.githubusercontent.com/125254483/222982536-b9ee34f2-b397-4da1-acce-9fb5b0e609e1.gif)
-
 
 </td>
 </tr>
