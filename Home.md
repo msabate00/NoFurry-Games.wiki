@@ -38,7 +38,9 @@ Was a game that required above average skill as it did not have the same versati
 - Technical Profile: https://www.arcade-museum.com/game_detail.php?game_id=9516
 - Player Sprites: https://www.spriters-resource.com/arcade/shinobi/sheet/60652/
 - _MAME_ Emulator Documentation: https://docs.mamedev.org/index.html
+- _MAME_ Cheat: http://cheat.retrogames.com/
 - BigShear: https://guobasoft.com/
 - Shinobi Longplay help: https://www.youtube.com/watch?v=tyoQ7m6BGZU 
+- Getting Sounds: https://www.reddit.com/r/MAME/comments/btz16u/playing_a_mame_game_without_musics_but_with_sound/
 
 
