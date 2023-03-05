@@ -33,6 +33,7 @@ Here you will find an image with all the sprites that the player can make:
 ![SpriteSheet_transparente_junto](https://user-images.githubusercontent.com/71668554/221435863-89a239a5-b9e6-45f2-b707-875352edcc50.png)
 
 Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/arcade/shinobi/sheet/60652/)]
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Player/SpriteSheet_transparente.png) of the player* <br><br>
 
 ### Enemies level 1
 
@@ -85,7 +86,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyBasic/SpriteSheet_EnemyBasic.png) of this enemy*
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyBasic/SpriteSheet_EnemyBasic.png) of this enemy*<br><br>
 
 
 #### Enemy pistol
@@ -133,7 +134,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyPistol/SpriteSheet_EnemyPistol.png) of this enemy*
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyPistol/SpriteSheet_EnemyPistol.png) of this enemy*<br><br>
 
 
 #### Enemy knife
@@ -180,7 +181,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyKnife/SpriteSheet_EnemyKnife.png) of this enemy*
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyKnife/SpriteSheet_EnemyKnife.png) of this enemy*<br><br>
 
 #### Enemy purple shield
 
@@ -230,7 +231,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyPurpleShield/SpriteSheet_EnemyPurpleShield.png) of this enemy* 
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyPurpleShield/SpriteSheet_EnemyPurpleShield.png) of this enemy* <br><br>
 
 ### Enemies level 2
 
@@ -303,7 +304,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </table>
 
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemySpiderman/SpriteSheet_Spiderman.png) of this enemy*
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemySpiderman/SpriteSheet_Spiderman.png) of this enemy*<br><br>
 
 
 #### Enemy brown shield
@@ -365,7 +366,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyBrownShield/SpriteSheet_EnemyBrownShield.png) of this enemy*
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyBrownShield/SpriteSheet_EnemyBrownShield.png) of this enemy*<br><br>
 
 
 ### Others
@@ -401,7 +402,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </tr>
 </table>
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Hostage/SpriteSheet_Hostage.png) of thsi element*
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Hostage/SpriteSheet_Hostage.png) of thsi element*<br><br>
 
 #### Boss1
 
@@ -500,7 +501,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </tr>
 </table>
 
-*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Boss1/SpriteSheet_Boss1.png) of the first boss*
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Boss1/SpriteSheet_Boss1.png) of the first boss*<br><br>
 
 
 ## Level art
