@@ -21,7 +21,7 @@
 * Die
 
  ### Basic Enemy
-* Strike
+* Strike [https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sounds/efects/EnemyBasic/PATADON.ogg]
 
  ### Pistol Enemy
 * Shoot
