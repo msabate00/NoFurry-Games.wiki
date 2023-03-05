@@ -1,28 +1,28 @@
 # Audio
 
 ## Game Music
-* Mission 1-1
-* Mission 1-2
-* Mission 1-3 (Boss)
-* Boss clear
-* Game Over
+* [Mission 1-1]
+* [Mission 1-2]
+* [Mission 1-3 (Boss)]
+* [Boss clear]
+* [Game Over]
 
 ## Effects [FX]
 
  ### Special Sounds
-* Coin
-* Rescue
-* Mission
-* 1
-* Finished
-* Typewriter
+* [Coin]
+* [Rescue]
+* [Mission]
+* [1]
+* [Finished]
+* [Typewriter]
 
  ### Character Sounds
-* Attack
-* Shuriken Attack
-* Jump 
-* Platform Jump
-* Die
+* [Attack]
+* [Shuriken Attack]
+* [Jump]
+* [Platform Jump]
+* [Die]
 
  ### Basic Enemy
 * [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
@@ -40,7 +40,7 @@
 * _none_
 
  ### Boss
-* Fire
-* Get Shooted
-* Get Shooted (right area)
-* Die
+* [Fire]
+* [Get Shooted]
+* [Get Shooted (right area)]
+* [Die]
