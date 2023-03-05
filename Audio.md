@@ -25,7 +25,7 @@
 * Die
 
  ### Basic Enemy
-* [Strike]
+* [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
 
  ### Pistol Enemy
 * [Shoot]
