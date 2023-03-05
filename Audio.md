@@ -8,7 +8,7 @@ In this section, we are going to put all the background songs that are in the di
 <tr>
 <td>Mission 1-1</td><td>
 
-[Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
 
 </td><td>
 
@@ -19,7 +19,7 @@ In this section, we are going to put all the background songs that are in the di
 <tr>
 <td>Mission 1-2</td><td>
 
-[Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
 
 </td><td>
 
@@ -30,7 +30,7 @@ In this section, we are going to put all the background songs that are in the di
 <tr>
 <td>Mission 1-3 (Boss)</td><td>
 
-[Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
 
 </td><td>
 
@@ -41,7 +41,7 @@ IMAGEN
 <tr>
 <td>Boss Clear</td><td>
 
-[Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)
 
 </td><td>
 
@@ -52,7 +52,7 @@ IMAGEN
 <tr>
 <td>Game Over</td><td>
 
-[Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)
 
 </td><td>
 
@@ -71,7 +71,7 @@ We are going to divide this section into different parts, which are the differen
 <tr>
 <td>Coin</td><td>
 
-[Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
 
 </td><td>
 
@@ -82,7 +82,7 @@ We are going to divide this section into different parts, which are the differen
 <tr>
 <td>Rescue</td><td>
 
-[Rescue](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
 
 </td><td>
 
@@ -93,7 +93,7 @@ We are going to divide this section into different parts, which are the differen
 <tr>
 <td>Mission</td><td>
 
-[Mission](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
 
 </td><td>
 
@@ -104,19 +104,19 @@ We are going to divide this section into different parts, which are the differen
 <tr>
 <td>1</td><td>
 
-[1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
 
 <tr>
 <td>Typewriter</td><td>
 
-[Typewriter](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
 </td>
 </tr>
 </tr>
 <tr>
 <td>Finished</td><td>
 
-[Finished](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Finished.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Finished.wav?raw=true)
 
 </td><td>
 
@@ -133,7 +133,7 @@ IMAGEN
 <tr>
 <td>Attack</td><td>
 
-[Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Attack.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Attack.wav?raw=true)
 
 </td><td>
 
@@ -144,7 +144,7 @@ IMAGEN
 <tr>
 <td>Shuriken Attack</td><td>
 
-[Shuriken Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Shuriken_Attack.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Shuriken_Attack.wav?raw=true)
 
 </td><td>
 
@@ -155,7 +155,7 @@ IMAGEN
 <tr>
 <td>Jump</td><td>
 
-[Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
 </td><td>
 
 ![SALTO](https://user-images.githubusercontent.com/125254483/222982160-3c28cdc8-afdb-4723-ace3-bdfab68ca8b0.png)
@@ -165,7 +165,7 @@ IMAGEN
 <tr>
 <td>Platform Jump</td><td>
 
-[Platform Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Plataform_Jump.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Plataform_Jump.wav?raw=true)
 
 </td><td>
 
@@ -176,7 +176,7 @@ IMAGEN
 <tr>
 <td>Die</td><td>
 
-[Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
 </td><td>
 
 ![221435863-89a239a5-b9e6-45f2-b70-875352edcc50](https://user-images.githubusercontent.com/125254483/222982770-46999838-6aa0-43ce-ba63-8232a831db94.png)
@@ -190,7 +190,7 @@ IMAGEN
 <tr>
 <td>Strike</td><td>
 
-[Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
 
 </td><td>
 
@@ -205,7 +205,7 @@ IMAGEN
 <tr>
 <td>Shoot</td><td>
 
-[Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
 </td><td>
 
 ![Disparo](https://user-images.githubusercontent.com/125254483/222982483-047d8e7c-acb3-486f-89b4-30b7880c0852.gif)
@@ -219,7 +219,7 @@ IMAGEN
 <tr>
 <td>Parry Attack</td><td>
 
-[Parry Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Shield%20Enemy%20(Both)/Parry_Attack.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Shield%20Enemy%20(Both)/Parry_Attack.wav?raw=true)
 
 </td><td>
 
@@ -234,7 +234,7 @@ IMAGEN
 <tr>
 <td>Fire</td><td>
 
-[Fire](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Fire_Boss.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Fire_Boss.wav?raw=true)
 
 </td><td>
 
@@ -247,7 +247,7 @@ IMAGEN
 <tr>
 <td>Get Shooted</td><td>
 
-[Get Shooted](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted.wav?raw=true)
 
 </td><td>
 
@@ -259,7 +259,7 @@ IMAGEN
 <tr>
 <td>Get Shooted (right area)</td><td>
 
-[Get Shooted (right area)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted(right%20area).wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted(right%20area).wav?raw=true)
 
 </td><td>
 
@@ -270,7 +270,7 @@ IMAGEN
 <tr>
 <td>Boss Die</td><td>
 
-[Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Boss_Die.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Boss_Die.wav?raw=true)
 
 </td><td>
 
