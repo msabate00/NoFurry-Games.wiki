@@ -1,7 +1,7 @@
 # Audio
 We are going to divide the background songs, and the sound effects of the game [SFX] into two large sections. Thanks to a function in the game itself, we were able to get all the types of sounds in the game. This function requires pressing the f2 key twice, to unlock a menu. By clicking the "space" key, all the sounds will sound consecutively.
 
-![Imagen de WhatsApp 2023-03-04 a las 12 43 25](https://user-images.githubusercontent.com/125254483/222984140-452df5bc-2e7b-4c4f-ac40-e265eb82c4a5.jpg)
+![Imagen de WhatsApp 2023-03-04 a las 12 43 25](https://user-images.githubusercontent.com/125254483/222984268-b1bece12-e9e0-4dac-a237-4cbdd6ba04c5.jpg)
 
 ## Game Music
 In this section, we are going to put all the background songs that are in the different levels and phases of the game. How they are: Mission 1-1, 1-2 and 1-3, the song that plays when the boss is killed, and the song that plays when the main character dies.
