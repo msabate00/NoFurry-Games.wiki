@@ -80,17 +80,6 @@ We are going to divide this section into different parts, which are the differen
 </td>
 </tr>
 <tr>
-<td>Rescue</td><td>
-
-[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
-
-</td><td>
-
-![221435665-c0ab418f-d948-44ba-878d-635041313902](https://user-images.githubusercontent.com/125254483/222982575-d7fff7f2-9b9e-4921-b282-8def7a6ff7dd.gif)
-
-</td>
-</tr>
-<tr>
 <td>Mission</td><td>
 
 [Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
@@ -121,6 +110,17 @@ We are going to divide this section into different parts, which are the differen
 </td><td>
 
 ![Captura de pantalla 2023-03-05 210642](https://user-images.githubusercontent.com/125254483/222983275-ca7a4bac-c5ed-4a7c-ad24-63fcd9c161b8.png)
+
+</td>
+</tr>
+<tr>
+<td>Rescue</td><td>
+
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
+
+</td><td>
+
+![221435665-c0ab418f-d948-44ba-878d-635041313902](https://user-images.githubusercontent.com/125254483/222982575-d7fff7f2-9b9e-4921-b282-8def7a6ff7dd.gif)
 
 </td>
 </tr>
