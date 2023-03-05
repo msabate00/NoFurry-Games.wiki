@@ -1,5 +1,3 @@
-# Art
-
 ## Mood analysis
 
 We can see that they have tried to make it as realistic as possible, in the same main menu can be clearly seen with those well-defined and drawn eyes, in turn the red color indicates that it will be a violent game and action and even that we can get angry. (Which is quite assured, since we die of a single blow, and we will have to repeat the level).
