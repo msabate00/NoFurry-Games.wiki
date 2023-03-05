@@ -7,7 +7,9 @@ In this section, we are going to put all the background songs that are in the di
 <table>
 <tr>
 <td>Mission 1-1</td><td>
+
 [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
+
 </td><td>IMAGEN</td>
 </tr>
 <tr>
