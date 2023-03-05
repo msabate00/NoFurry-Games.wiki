@@ -3,6 +3,7 @@ We are going to divide the background songs, and the sound effects of the game [
 
 ## Game Music
 In this section, we are going to put all the background songs that are in the different levels and phases of the game. How they are: Mission 1-1, 1-2 and 1-3, the song that plays when the boss is killed, and the song that plays when the main character dies.
+
 <table>
 <tr>
 <td>Mission 1-1</td><td>[Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)</td><td>IMAGEN</td>
@@ -19,8 +20,8 @@ In this section, we are going to put all the background songs that are in the di
 <tr>
 <td>Game Over</td><td>[Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)</td><td>IMAGEN</td>
 </tr>
-
 </table>
+
 * [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
 * [Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
 * [Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
