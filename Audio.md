@@ -1,5 +1,3 @@
-# Audio
-
 ## Game Music
 * [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
 * [Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
