@@ -85,6 +85,8 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyBasic/SpriteSheet_EnemyBasic.png) of this enemy*
+
 
 #### Enemy pistol
 
@@ -131,6 +133,8 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyPistol/SpriteSheet_EnemyPistol.png) of this enemy*
+
 
 #### Enemy knife
 
@@ -176,6 +180,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyKnife/SpriteSheet_EnemyKnife.png) of this enemy*
 
 #### Enemy purple shield
 
@@ -224,6 +229,8 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </tr>
 
 </table>
+
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyPurpleShield/SpriteSheet_EnemyPurpleShield.png) of this enemy* 
 
 ### Enemies level 2
 
@@ -296,6 +303,9 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </table>
 
 
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemySpiderman/SpriteSheet_Spiderman.png) of this enemy*
+
+
 #### Enemy brown shield
 
 <table>
@@ -355,7 +365,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 
 </table>
 
-
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/EnemyBrownShield/SpriteSheet_EnemyBrownShield.png) of this enemy*
 
 
 ### Others
@@ -391,6 +401,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </tr>
 </table>
 
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Hostage/SpriteSheet_Hostage.png) of thsi element*
 
 #### Boss1
 
@@ -489,7 +500,7 @@ Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/ar
 </tr>
 </table>
 
-
+*[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Boss1/SpriteSheet_Boss1.png) of the first boss*
 
 
 ## Level art
