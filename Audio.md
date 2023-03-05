@@ -138,7 +138,7 @@ In this category are placed, all the sounds that the main character emits when d
 
 </td><td>
 
-![DAÑO NO DISPARO](https://user-images.githubusercontent.com/125254483/222982845-ee1ce217-2b4c-44d5-bc7d-e4d79003726b.png)
+<img src="https://user-images.githubusercontent.com/125254483/222982845-ee1ce217-2b4c-44d5-bc7d-e4d79003726b.png" width="400px">
 
 </td>
 </tr>
@@ -149,7 +149,7 @@ In this category are placed, all the sounds that the main character emits when d
 
 </td><td>
 
-![DISPARO](https://user-images.githubusercontent.com/125254483/222982152-bda60392-e4fd-41d8-9143-e6a92cec943f.png)
+<img src="https://user-images.githubusercontent.com/125254483/222982152-bda60392-e4fd-41d8-9143-e6a92cec943f.png" width="400px">
 
 </td>
 </tr>
@@ -159,7 +159,7 @@ In this category are placed, all the sounds that the main character emits when d
 [Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
 </td><td>
 
-![SALTO](https://user-images.githubusercontent.com/125254483/222982160-3c28cdc8-afdb-4723-ace3-bdfab68ca8b0.png)
+<img src="https://user-images.githubusercontent.com/125254483/222982160-3c28cdc8-afdb-4723-ace3-bdfab68ca8b0.png" width="200px">
 
 </td>
 </tr>
@@ -170,7 +170,7 @@ In this category are placed, all the sounds that the main character emits when d
 
 </td><td>
 
-![SALO ALTO](https://user-images.githubusercontent.com/125254483/222982165-884c1a48-80e0-477d-955f-d1477f303618.png)
+<img src="https://user-images.githubusercontent.com/125254483/222982165-884c1a48-80e0-477d-955f-d1477f303618.png" width="200px">
 
 </td>
 </tr>
@@ -247,7 +247,7 @@ In this category they are placed, all the sounds that the Boss emits.
 
 </td><td>
 
-![Fire](https://user-images.githubusercontent.com/125254483/222982223-491a2efb-798c-44d6-a3eb-9bffcb2b15c2.png)
+<img src="https://user-images.githubusercontent.com/125254483/222982223-491a2efb-798c-44d6-a3eb-9bffcb2b15c2.png" width="400px">
 
 
 </td>
@@ -260,7 +260,7 @@ In this category they are placed, all the sounds that the Boss emits.
 
 </td><td>
 
-![Captura de pantalla 2023-03-05 211418](https://user-images.githubusercontent.com/125254483/222983578-7750e5e2-77be-4147-93ba-63bf239dcda8.png)
+<img src="https://user-images.githubusercontent.com/125254483/222983578-7750e5e2-77be-4147-93ba-63bf239dcda8.png" width="400px">
 
 </td>
 </tr>
@@ -272,7 +272,7 @@ In this category they are placed, all the sounds that the Boss emits.
 
 </td><td>
 
-![Captura de pantalla 2023-03-05 211310](https://user-images.githubusercontent.com/125254483/222983555-ff22fe7f-0458-497b-8e0e-b067ce4e300f.png)
+<img src="https://user-images.githubusercontent.com/125254483/222983555-ff22fe7f-0458-497b-8e0e-b067ce4e300f.png" width="400px">
 
 </td>
 </tr>
@@ -283,7 +283,8 @@ In this category they are placed, all the sounds that the Boss emits.
 
 </td><td>
 
-![Captura de pantalla 2023-03-05 211613](https://user-images.githubusercontent.com/125254483/222983595-b3b96d9b-f08a-4a48-8b16-795cc558152d.png)
+
+<img src="https://user-images.githubusercontent.com/125254483/222983595-b3b96d9b-f08a-4a48-8b16-795cc558152d.png" width="400px">
 
 </td>
 </tr>
