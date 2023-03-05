@@ -137,7 +137,7 @@ IMAGEN
 
 </td><td>
 
-![DAÑO NO DISPARO](https://user-images.githubusercontent.com/125254483/222982695-2905a9aa-8dfb-4eb0-a98c-09f7b45db5a0.png)
+![DAÑO NO DISPARO](https://user-images.githubusercontent.com/125254483/222982845-ee1ce217-2b4c-44d5-bc7d-e4d79003726b.png)
 
 </td>
 </tr>
