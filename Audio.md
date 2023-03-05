@@ -46,22 +46,54 @@ In this section, we are going to put all the background songs that are in the di
 </tr>
 </table>
 
-* [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
-* [Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
-* [Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
-* [Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)
-* [Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)
-
 ## Effects [SFX]
 We are going to divide this section into different parts, which are the different enemies, and the main character itself. Also a list of effects that are executed at specific times during the game.
 
  ### Special Sounds
-* [Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
-* [Rescue](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
-* [Mission](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
-* [1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
-* [Finished](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Finished.wav?raw=true)
-* [Typewriter](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
+<table>
+<tr>
+<td>Mission 1-1</td><td>
+
+[Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
+
+</td><td></td>
+</tr>
+<tr>
+<td>Mission 1-2</td><td>
+
+[Rescue](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
+
+</td><td>
+</td>
+</tr>
+<tr>
+<td>Mission 1-3 (Boss)</td><td>
+
+[Mission](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
+
+</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Boss Clear</td><td>
+
+[1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
+
+</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Game Over</td><td>
+
+[Finished](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Finished.wav?raw=true)
+
+</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Mission 1-1</td><td>
+
+[Typewriter](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
+</td><td></td>
+</tr>
+</table>
 
  ### Character Sounds
 * [Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Attack.wav?raw=true)
