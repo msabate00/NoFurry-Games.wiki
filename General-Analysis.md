@@ -1,8 +1,3 @@
-## Content's Table
-- Context
-- Technical Profile
-- History Of The game
-
 ## Context
 The protagonist of the video game is Joe Musashi. Musashi's story begins when as a young and weak boy he enters the Oboro dojo, where little by little with much training and dedication he becomes the most respected ninja in the clan. The Zeed crime syndicate kidnaps all the children of the Oboro members and Musashi must take charge of rescuing all the children and defeating the members of the enemy syndicate.
 
