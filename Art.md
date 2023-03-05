@@ -4,6 +4,9 @@ We can see that they have tried to make it as realistic as possible, in the same
 
 It is a video game where the artistic part tries not to look completely cartoon, although there are elements such as fireballs, Spider-Man, throw infinite weapons, skills, etc…
 
+![shinobi_nivel2_malo_primero-0745](https://user-images.githubusercontent.com/71668554/222978910-3b6f81de-2805-4f4d-87aa-fb6a5307b314.png)
+
+
 Clearly, inspiration is taken from the ninja series of that time. Since we can see it represented in the characterization of the enemies. Where, either by features or attire, you can see that they do not belong to the side of the ninjas.
 
 Everything has enough detail, I try to make it look as real as possible. Our character has many curves and convexities, while the enemies are full of angles, either by the stick, the ribbons of clothing or feet. These angles give us to understand that they are bad thanks to the fact that they can provide us with distress and discomfort.
