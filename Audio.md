@@ -13,16 +13,32 @@ In this section, we are going to put all the background songs that are in the di
 </td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Mission 1-2</td><td>[Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)</td><td>IMAGEN</td>
+<td>Mission 1-2</td><td>
+
+[Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
+
+</td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Mission 1-3 (Boss)</td><td>[Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)</td><td>IMAGEN</td>
+<td>Mission 1-3 (Boss)</td><td>
+
+[Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
+
+</td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Boss Clear</td><td>[Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)</td><td>IMAGEN</td>
+<td>Boss Clear</td><td>
+
+[Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)
+
+</td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Game Over</td><td>[Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)</td><td>IMAGEN</td>
+<td>Game Over</td><td>
+
+[Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)
+
+</td><td>IMAGEN</td>
 </tr>
 </table>
 
