@@ -34,7 +34,7 @@ In this section, we are going to put all the background songs that are in the di
 
 </td><td>
 
-IMAGEN
+![Captura de pantalla 2023-03-05 211029](https://user-images.githubusercontent.com/125254483/222983377-f6ad11dd-921f-4f15-9903-c5f10b5138d8.png)
 
 </td>
 </tr>
