@@ -45,7 +45,7 @@ IMAGEN
 
 </td><td>
 
-IMAGEN
+![Captura de pantalla 2023-03-05 210853](https://user-images.githubusercontent.com/125254483/222983315-8b4fbe2c-d1a6-489b-82d8-221aafa64101.png)
 
 </td>
 </tr>
