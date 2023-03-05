@@ -23,8 +23,17 @@
  ### Basic Enemy
 * Strike
 
- ### Shield Enemy
+ ### Pistol Enemy
+* Shoot
+
+ ### Shield Enemy (_Both_)
 * Parry Attack
+
+ ### Spiderman
+* _none_
+
+ ### Knife Enemy
+* _none_
 
  ### BOSS
 * Fire
