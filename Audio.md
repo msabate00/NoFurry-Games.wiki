@@ -251,7 +251,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-
+![Captura de pantalla 2023-03-05 211418](https://user-images.githubusercontent.com/125254483/222983578-7750e5e2-77be-4147-93ba-63bf239dcda8.png)
 
 </td>
 </tr>
@@ -263,7 +263,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-
+![Captura de pantalla 2023-03-05 211310](https://user-images.githubusercontent.com/125254483/222983555-ff22fe7f-0458-497b-8e0e-b067ce4e300f.png)
 
 </td>
 </tr>
@@ -274,7 +274,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-
+![Captura de pantalla 2023-03-05 211613](https://user-images.githubusercontent.com/125254483/222983595-b3b96d9b-f08a-4a48-8b16-795cc558152d.png)
 
 </td>
 </tr>
