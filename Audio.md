@@ -66,7 +66,7 @@ In this section, we are going to put all the background songs that are in the di
 </table>
 
 ## Effects [SFX]
-We are going to divide this section into different parts, which are the different enemies, and the main character itself. Also a list of effects that are executed at specific times during the game.
+We are going to divide this section into different parts, which are the different enemies, and the main character itself. Also a list of effects that are executed at specific times during the game. It is worth mentioning that some enemies do not make any kind of noise, and that is why they are not on this page.
 
  ### Special Sounds
 In this category, all sounds are placed, which are activated at a specific time.
