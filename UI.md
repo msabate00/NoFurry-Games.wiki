@@ -1,5 +1,3 @@
-# UI
-
 ## Workflow of menus
 ### Intro
 When join the game, in the screen, a ninja is looking left and right in the center of the video.Afterwards, the name of the game (忍) will come to the middle and upper part in a swirling animation. At this time, the first screen is completed. In this screen, there are two The company's logo (SEGA) and the year the game was produced.
