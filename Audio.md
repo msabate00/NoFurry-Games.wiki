@@ -12,6 +12,10 @@
  ### Special Sounds
 * Coin
 * Rescue
+* Mission
+* 1
+* Finished
+* Typewriter
 
  ### Character Sounds
 * Attack
