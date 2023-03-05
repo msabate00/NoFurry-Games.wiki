@@ -76,6 +76,7 @@ We are going to divide this section into different parts, which are the differen
 In this category, all sounds are placed, which are activated at a specific time.
 
 <table>
+<tr><th>Name</th><th>File</th><th>Reference image</th></tr>
 <tr>
 <td>Coin</td><td>
 
@@ -131,6 +132,7 @@ In this category, all sounds are placed, which are activated at a specific time.
 In this category are placed, all the sounds that the main character emits when doing actions
 
 <table>
+<tr><th>Name</th><th>File</th><th>Reference image</th></tr>
 <tr>
 <td>Attack</td><td>
 
@@ -190,6 +192,7 @@ In this category are placed, all the sounds that the main character emits when d
 In this category are placed, all the sounds that the Basic Enemy emits.
 
 <table>
+<tr><th>Name</th><th>File</th><th>Reference image</th></tr>
 <tr>
 <td>Strike</td><td>
 
@@ -201,12 +204,14 @@ In this category are placed, all the sounds that the Basic Enemy emits.
 
 </td>
 </tr>
-<table>
+</table>
+
 
  ### Pistol Enemy
 In this category they are placed, all the sounds that the Pistol Enemy emits.
 
 <table>
+<tr><th>Name</th><th>File</th><th>Reference image</th></tr>
 <tr>
 <td>Shoot</td><td>
 
@@ -217,12 +222,14 @@ In this category they are placed, all the sounds that the Pistol Enemy emits.
 
 </td>
 </tr>
-<table>
+</table>
+
 
  ### Shield Enemy (_Both_)
 In this category they are placed, all the sounds that the Shield Enemy emits.
 
 <table>
+<tr><th>Name</th><th>File</th><th>Reference image</th></tr>
 <tr>
 <td>Parry Attack</td><td>
 
@@ -234,12 +241,14 @@ In this category they are placed, all the sounds that the Shield Enemy emits.
 
 </td>
 </tr>
-<table>
+</table>
+
 
  ### Boss
 In this category they are placed, all the sounds that the Boss emits.
 
 <table>
+<tr><th>Name</th><th>File</th><th>Reference image</th></tr>
 <tr>
 <td>Fire</td><td>
 
