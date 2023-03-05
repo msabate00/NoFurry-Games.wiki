@@ -1,5 +1,3 @@
-# Design
-
 ## Narrative Structure
 At the beginning of the game, we start with mission 1, titled "Purse the terrorists." Next, a map of the city is shown to us. On it, there are 3 yellow squares, and one of them is flashing. This indicates that the first 3 stages before the boss happen in each of the parcels shown. Additionally, the final boss of the mission is shown on the map.
 
