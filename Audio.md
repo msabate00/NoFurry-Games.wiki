@@ -1,12 +1,15 @@
 # Audio
 We are going to divide the background songs, and the sound effects of the game [SFX] into two large sections. Thanks to a function in the game itself, we were able to get all the types of sounds in the game. This function requires pressing the f2 key twice, to unlock a menu. By clicking the "space" key, all the sounds will sound consecutively.
 
-![Imagen de WhatsApp 2023-03-04 a las 12 43 25](https://user-images.githubusercontent.com/125254483/222984268-b1bece12-e9e0-4dac-a237-4cbdd6ba04c5.jpg)
+<img src="https://user-images.githubusercontent.com/125254483/222984268-b1bece12-e9e0-4dac-a237-4cbdd6ba04c5.jpg" width="600px">
 
 ## Game Music
 In this section, we are going to put all the background songs that are in the different levels and phases of the game. How they are: Mission 1-1, 1-2 and 1-3, the song that plays when the boss is killed, and the song that plays when the main character dies.
 
 <table>
+
+<tr><th>Name</th><th>File</th><th>Reference image</th></tr>
+
 <tr>
 <td>Mission 1-1</td><td>
 
@@ -14,7 +17,8 @@ In this section, we are going to put all the background songs that are in the di
 
 </td><td>
 
-![LEVEL 1](https://user-images.githubusercontent.com/125254483/222981605-76b2ff0e-76d8-47cc-8317-f2c23dd33121.png)
+<img src="https://user-images.githubusercontent.com/125254483/222981605-76b2ff0e-76d8-47cc-8317-f2c23dd33121.png" width="400px">
+
 
 </td>
 </tr>
@@ -25,7 +29,7 @@ In this section, we are going to put all the background songs that are in the di
 
 </td><td>
 
-![h](https://user-images.githubusercontent.com/125254483/222980782-8bbabf91-a470-443d-a591-fdd9f69c6d09.png)
+<img src="https://user-images.githubusercontent.com/125254483/222980782-8bbabf91-a470-443d-a591-fdd9f69c6d09.png" width="400px">
 
 </td>
 </tr>
@@ -36,7 +40,7 @@ In this section, we are going to put all the background songs that are in the di
 
 </td><td>
 
-![Captura de pantalla 2023-03-05 211029](https://user-images.githubusercontent.com/125254483/222983377-f6ad11dd-921f-4f15-9903-c5f10b5138d8.png)
+<img src="https://user-images.githubusercontent.com/125254483/222983377-f6ad11dd-921f-4f15-9903-c5f10b5138d8.png" width="400px">
 
 </td>
 </tr>
@@ -47,7 +51,7 @@ In this section, we are going to put all the background songs that are in the di
 
 </td><td>
 
-![Captura de pantalla 2023-03-05 210853](https://user-images.githubusercontent.com/125254483/222983315-8b4fbe2c-d1a6-489b-82d8-221aafa64101.png)
+<img src="https://user-images.githubusercontent.com/125254483/222983315-8b4fbe2c-d1a6-489b-82d8-221aafa64101.png" width="400px">
 
 </td>
 </tr>
@@ -58,7 +62,7 @@ In this section, we are going to put all the background songs that are in the di
 
 </td><td>
 
-![Game Over](https://user-images.githubusercontent.com/125254483/222982298-153cf565-1e16-40ba-a619-d85f6dd02cb7.png)
+<img src="https://user-images.githubusercontent.com/125254483/222982298-153cf565-1e16-40ba-a619-d85f6dd02cb7.png" width="400px">
 
 
 </td>
