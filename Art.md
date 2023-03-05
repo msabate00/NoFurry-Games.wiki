@@ -4,8 +4,6 @@ We can see that they have tried to make it as realistic as possible, in the same
 
 It is a video game where the artistic part tries not to look completely cartoon, although there are elements such as fireballs, Spider-Man, throw infinite weapons, skills, etc…
 
-<img src="https://user-images.githubusercontent.com/71668554/222978910-3b6f81de-2805-4f4d-87aa-fb6a5307b314.png" width="600px">
-
 
 Clearly, inspiration is taken from the ninja series of that time. Since we can see it represented in the characterization of the enemies. Where, either by features or attire, you can see that they do not belong to the side of the ninjas.
 
@@ -13,7 +11,7 @@ Everything has enough detail, I try to make it look as real as possible. Our cha
 
 In the background section, it looks like they have used more saturated colors to clearly differentiate it from the main thing.
 
-
+<img src="https://user-images.githubusercontent.com/71668554/222978910-3b6f81de-2805-4f4d-87aa-fb6a5307b314.png" width="600px">
 
 ## Sprites
 
