@@ -87,7 +87,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-![RESCATE](https://user-images.githubusercontent.com/125254483/222981766-7fac555f-fcf9-4e17-b12b-b630ed6a1273.png)
+![221435665-c0ab418f-d948-44ba-878d-635041313902](https://user-images.githubusercontent.com/125254483/222982575-d7fff7f2-9b9e-4921-b282-8def7a6ff7dd.gif)
 
 </td>
 </tr>
@@ -197,8 +197,7 @@ IMAGEN
 
 </td><td>
 
-![PATADA](https://user-images.githubusercontent.com/125254483/222982189-80b867e4-5d7e-4d67-af25-aac52e8352a4.png)
-
+![221433778-05300feb-0f3f-4f24-adda-5a3572825f2f](https://user-images.githubusercontent.com/125254483/222982511-44648290-09ff-4cc7-a727-0ac7edb51607.gif)
 
 </td>
 </tr>
@@ -212,8 +211,7 @@ IMAGEN
 [Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
 </td><td>
 
-![ENEMIGO DISPARA](https://user-images.githubusercontent.com/125254483/222982196-1f845132-79e9-468b-8833-966b8890ae29.png)
-
+![Disparo](https://user-images.githubusercontent.com/125254483/222982483-047d8e7c-acb3-486f-89b4-30b7880c0852.gif)
 
 </td>
 </tr>
@@ -228,7 +226,7 @@ IMAGEN
 
 </td><td>
 
-![DAÑO A ESCUDO](https://user-images.githubusercontent.com/125254483/222982203-d81bcb1b-64ac-47f1-92d4-fa82442d4a07.png)
+![221958247-e8ac8653-8e39-41d5-830b-ba0e49a3398f](https://user-images.githubusercontent.com/125254483/222982536-b9ee34f2-b397-4da1-acce-9fb5b0e609e1.gif)
 
 
 </td>
