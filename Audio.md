@@ -120,7 +120,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-IMAGEN
+![Captura de pantalla 2023-03-05 210642](https://user-images.githubusercontent.com/125254483/222983275-ca7a4bac-c5ed-4a7c-ad24-63fcd9c161b8.png)
 
 </td>
 </tr>
