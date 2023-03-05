@@ -3,9 +3,9 @@
 ## Game Music
 * Mission 1-1
 * Mission 1-2
-* Mission 1-3 (BOSS)
-* Mission finished
-* Stage Clear
+* Mission 1-3 (Boss)
+* Boss clear
+* Game Over
 
 ## Effects [FX]
 
@@ -39,7 +39,7 @@
  ### Knife Enemy
 * _none_
 
- ### BOSS
+ ### Boss
 * Fire
 * Get Shooted
 * Get Shooted (right area)
