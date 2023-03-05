@@ -3,7 +3,24 @@ We are going to divide the background songs, and the sound effects of the game [
 
 ## Game Music
 In this section, we are going to put all the background songs that are in the different levels and phases of the game. How they are: Mission 1-1, 1-2 and 1-3, the song that plays when the boss is killed, and the song that plays when the main character dies.
+<table>
+<tr>
+<td>Mission 1-1</td><td>[Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Mission 1-2</td><td>[Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Mission 1-3 (Boss)</td><td>[Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Boss Clear</td><td>[Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Game Over</td><td>[Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)</td><td>IMAGEN</td>
+</tr>
 
+</table>
 * [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
 * [Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
 * [Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
@@ -14,7 +31,6 @@ In this section, we are going to put all the background songs that are in the di
 We are going to divide this section into different parts, which are the different enemies, and the main character itself. Also a list of effects that are executed at specific times during the game.
 
  ### Special Sounds
-![221434248-31216382-b43c-4c29-a12a-fc199503836b](https://user-images.githubusercontent.com/125254483/222980139-c831d963-c750-4f78-8360-5b6cf2fba29e.gif)
 * [Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
 * [Rescue](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
 * [Mission](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
@@ -28,17 +44,7 @@ We are going to divide this section into different parts, which are the differen
 * [Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
 * [Platform Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Plataform_Jump.wav?raw=true)
 * [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
-<table>
-<tr>
-<tr>
-<tr>
-<td>celda1</td><td>celda2</td>
-</tr>
-<tr>
-<td>celda1</td><td>celda2</td>
-</tr>
 
-</table>
  ### Basic Enemy
 * [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
 
