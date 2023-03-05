@@ -146,13 +146,57 @@ We are going to divide this section into different parts, which are the differen
 <table>
 
  ### Pistol Enemy
-* [Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
+<table>
+<tr>
+<td>Mission 1-1</td><td>
+
+[Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
+</td><td></td>
+</tr>
+<table>
 
  ### Shield Enemy (_Both_)
-* [Parry Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Shield%20Enemy%20(Both)/Parry_Attack.wav?raw=true)
+<table>
+<tr>
+<td>Mission 1-1</td><td>
+
+[Parry Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Shield%20Enemy%20(Both)/Parry_Attack.wav?raw=true)
+
+</td><td></td>
+</tr>
+<table>
 
  ### Boss
-* [Fire](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Fire_Boss.wav?raw=true)
-* [Get Shooted](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted.wav?raw=true)
-* [Get Shooted (right area)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted(right%20area).wav?raw=true)
-* [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Boss_Die.wav?raw=true)
+<table>
+<tr>
+<td>Mission 1-1</td><td>
+
+[Fire](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Fire_Boss.wav?raw=true)
+
+</td><td></td>
+</tr>
+
+<tr>
+<td>Mission 1-1</td><td>
+
+[Get Shooted](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted.wav?raw=true)
+
+</td><td></td>
+</tr>
+
+<tr>
+<td>Mission 1-1</td><td>
+
+[Get Shooted (right area)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted(right%20area).wav?raw=true)
+
+
+</td><td></td>
+</tr>
+<tr>
+<td>Mission 1-1</td><td>
+
+[Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Boss_Die.wav?raw=true)
+
+</td><td></td>
+</tr>
+<table>
