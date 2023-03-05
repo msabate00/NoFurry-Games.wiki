@@ -96,14 +96,54 @@ We are going to divide this section into different parts, which are the differen
 </table>
 
  ### Character Sounds
-* [Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Attack.wav?raw=true)
-* [Shuriken Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Shuriken_Attack.wav?raw=true)
-* [Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
-* [Platform Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Plataform_Jump.wav?raw=true)
-* [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
+
+<table>
+<tr>
+<td>Mission 1-1</td><td>
+
+[Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Attack.wav?raw=true)
+
+</td><td></td>
+</tr>
+<tr>
+<td>Mission 1-2</td><td>
+
+[Shuriken Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Shuriken_Attack.wav?raw=true)
+
+</td><td>
+</td>
+</tr>
+<tr>
+<td>Mission 1-3 (Boss)</td><td>
+
+[Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
+</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Boss Clear</td><td>
+
+[Platform Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Plataform_Jump.wav?raw=true)
+
+</td><td>IMAGEN</td>
+</tr>
+<tr>
+<td>Game Over</td><td>
+
+[Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
+</td><td>IMAGEN</td>
+</tr>
+</table>
 
  ### Basic Enemy
-* [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
+<table>
+<tr>
+<td>Mission 1-1</td><td>
+
+ [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
+
+</td><td></td>
+</tr>
+<table>
 
  ### Pistol Enemy
 * [Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
