@@ -1,11 +1,16 @@
+# Audio
+We are going to divide the background songs, and the sound effects of the game [SFX] into two large sections.
+
 ## Game Music
+In this section, we are going to put all the background songs that are in the different levels and phases of the game. How they are: Mission 1-1, 1-2 and 1-3, the song that plays when the boss is killed, and the song that plays when the main character dies.
+
 * [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
 * [Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
 * [Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
 * [Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)
 * [Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)
 
-## Effects [FX]
+## Effects [SFX]
 
  ### Special Sounds
 * [Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
@@ -30,12 +35,6 @@
 
  ### Shield Enemy (_Both_)
 * [Parry Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Shield%20Enemy%20(Both)/Parry_Attack.wav?raw=true)
-
- ### Spiderman
-* _none_
-
- ### Knife Enemy
-* _none_
 
  ### Boss
 * [Fire](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Fire_Boss.wav?raw=true)
