@@ -10,14 +10,18 @@ In this section, we are going to put all the background songs that are in the di
 
 [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
 
-</td><td>IMAGEN</td>
+</td><td></td>
 </tr>
 <tr>
 <td>Mission 1-2</td><td>
 
 [Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
 
-</td><td>IMAGEN</td>
+</td><td>
+
+![h](https://user-images.githubusercontent.com/125254483/222980782-8bbabf91-a470-443d-a591-fdd9f69c6d09.png)
+
+</td>
 </tr>
 <tr>
 <td>Mission 1-3 (Boss)</td><td>
