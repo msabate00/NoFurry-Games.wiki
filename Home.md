@@ -38,6 +38,6 @@ Shinobi is basically a horizontal scrolling action game, in which the player mov
 - Technical Profile: https://www.arcade-museum.com/game_detail.php?game_id=9516
 - Player Sprites: https://www.spriters-resource.com/arcade/shinobi/sheet/60652/
 - _MAME_ Emulator Documentation: https://docs.mamedev.org/index.html
-
+- BigShear: https://guobasoft.com/
 
 
