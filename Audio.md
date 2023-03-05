@@ -11,6 +11,7 @@ In this section, we are going to put all the background songs that are in the di
 * [Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)
 
 ## Effects [SFX]
+We are going to divide this section into different parts, which are the different enemies, and the main character itself. Also a list of effects that are executed at specific times during the game.
 
  ### Special Sounds
 * [Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
