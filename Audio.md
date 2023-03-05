@@ -1,37 +1,37 @@
 # Audio
 
 ## Game Music
-* [Mission 1-1]
-* [Mission 1-2]
-* [Mission 1-3 (Boss)]
-* [Boss clear]
-* [Game Over]
+* [Mission 1-1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-1.ogg?raw=true)
+* [Mission 1-2](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-2.ogg?raw=true)
+* [Mission 1-3 (Boss)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Mission%201-3%20(Boss).ogg?raw=true)
+* [Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)
+* [Game Over](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Game_Over.ogg?raw=true)
 
 ## Effects [FX]
 
  ### Special Sounds
-* [Coin]
-* [Rescue]
-* [Mission]
-* [1]
-* [Finished]
-* [Typewriter]
+* [Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
+* [Rescue](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
+* [Mission](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
+* [1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
+* [Finished](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Finished.wav?raw=true)
+* [Typewriter](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
 
  ### Character Sounds
-* [Attack]
-* [Shuriken Attack]
-* [Jump]
-* [Platform Jump]
-* [Die]
+* [Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Attack.wav?raw=true)
+* [Shuriken Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Shuriken_Attack.wav?raw=true)
+* [Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
+* [Platform Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Plataform_Jump.wav?raw=true)
+* [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
 
  ### Basic Enemy
 * [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
 
  ### Pistol Enemy
-* [Shoot]
+* [Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
 
  ### Shield Enemy (_Both_)
-* [Parry Attack]
+* [Parry Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Shield%20Enemy%20(Both)/Parry_Attack.wav?raw=true)
 
  ### Spiderman
 * _none_
@@ -40,7 +40,7 @@
 * _none_
 
  ### Boss
-* [Fire]
-* [Get Shooted]
-* [Get Shooted (right area)]
-* [Die]
+* [Fire](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Fire_Boss.wav?raw=true)
+* [Get Shooted](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted.wav?raw=true)
+* [Get Shooted (right area)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted(right%20area).wav?raw=true)
+* [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Boss_Die.wav?raw=true)
