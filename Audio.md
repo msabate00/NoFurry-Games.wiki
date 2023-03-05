@@ -21,13 +21,13 @@
 * Die
 
  ### Basic Enemy
-* [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sounds/efects/EnemyBasic/PATADON.ogg)
+* [Strike]
 
  ### Pistol Enemy
-* [Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sounds/efects/EnemyPistol/Disparo-Malo.ogg)
+* [Shoot]
 
  ### Shield Enemy (_Both_)
-* [Parry Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sounds/efects/EnemyPurpleShield/Disparo-contra-escudo.ogg)
+* [Parry Attack]
 
  ### Spiderman
 * _none_
