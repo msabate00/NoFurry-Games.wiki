@@ -191,6 +191,8 @@ In this category are placed, all the sounds that the main character emits when d
 </table>
 
  ### Basic Enemy
+In this category are placed, all the sounds that the Basic Enemy emits.
+
 <table>
 <tr>
 <td>Strike</td><td>
@@ -206,6 +208,8 @@ In this category are placed, all the sounds that the main character emits when d
 <table>
 
  ### Pistol Enemy
+In this category they are placed, all the sounds that the Pistol Enemy emits.
+
 <table>
 <tr>
 <td>Shoot</td><td>
@@ -220,6 +224,8 @@ In this category are placed, all the sounds that the main character emits when d
 <table>
 
  ### Shield Enemy (_Both_)
+In this category they are placed, all the sounds that the Shield Enemy emits.
+
 <table>
 <tr>
 <td>Parry Attack</td><td>
@@ -235,6 +241,8 @@ In this category are placed, all the sounds that the main character emits when d
 <table>
 
  ### Boss
+In this category they are placed, all the sounds that the Boss emits.
+
 <table>
 <tr>
 <td>Fire</td><td>
