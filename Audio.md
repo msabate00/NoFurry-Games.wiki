@@ -83,33 +83,24 @@ In this category, all sounds are placed, which are activated at a specific time.
 
 </td><td>
 
-![MONEDAS](https://user-images.githubusercontent.com/125254483/222981751-e8e06144-0333-400d-83a4-6e237a09f92f.png)
+<img src="https://user-images.githubusercontent.com/125254483/222981751-e8e06144-0333-400d-83a4-6e237a09f92f.png" width="400px">
 
 </td>
 </tr>
 <tr>
-<td>Mission</td><td>
+<td>Mission <br> Typewriter <br> One</td><td>
 
-[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true) <br>
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true) <br>
+[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
 
 </td><td>
 
-![MISSION 1](https://user-images.githubusercontent.com/125254483/222981792-913d2f84-95bc-40a5-a1da-2e3680d1d44a.png)
+<img src="https://user-images.githubusercontent.com/125254483/222981792-913d2f84-95bc-40a5-a1da-2e3680d1d44a.png" width="400px">
 
 </td>
 </tr>
-<tr>
-<td>1</td><td>
 
-[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
-
-<tr>
-<td>Typewriter</td><td>
-
-[Audio File](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
-</td>
-</tr>
-</tr>
 <tr>
 <td>Finished</td><td>
 
@@ -117,7 +108,7 @@ In this category, all sounds are placed, which are activated at a specific time.
 
 </td><td>
 
-![Captura de pantalla 2023-03-05 210642](https://user-images.githubusercontent.com/125254483/222983275-ca7a4bac-c5ed-4a7c-ad24-63fcd9c161b8.png)
+<img src="https://user-images.githubusercontent.com/125254483/222983275-ca7a4bac-c5ed-4a7c-ad24-63fcd9c161b8.png" width="400px">
 
 </td>
 </tr>
@@ -129,6 +120,7 @@ In this category, all sounds are placed, which are activated at a specific time.
 </td><td>
 
 ![221435665-c0ab418f-d948-44ba-878d-635041313902](https://user-images.githubusercontent.com/125254483/222982575-d7fff7f2-9b9e-4921-b282-8def7a6ff7dd.gif)
+
 
 </td>
 </tr>
