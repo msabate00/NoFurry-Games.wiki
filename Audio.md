@@ -52,14 +52,14 @@ We are going to divide this section into different parts, which are the differen
  ### Special Sounds
 <table>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Coin</td><td>
 
 [Coin](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Coin.wav?raw=true)
 
 </td><td></td>
 </tr>
 <tr>
-<td>Mission 1-2</td><td>
+<td>Rescue</td><td>
 
 [Rescue](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Generic/Rescue.wav?raw=true)
 
@@ -67,28 +67,28 @@ We are going to divide this section into different parts, which are the differen
 </td>
 </tr>
 <tr>
-<td>Mission 1-3 (Boss)</td><td>
+<td>Mission</td><td>
 
 [Mission](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Mission.wav?raw=true)
 
 </td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Boss Clear</td><td>
+<td>1</td><td>
 
 [1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
 
 </td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Game Over</td><td>
+<td>Finished</td><td>
 
 [Finished](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Finished.wav?raw=true)
 
 </td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Typewriter</td><td>
 
 [Typewriter](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
 </td><td></td>
@@ -99,14 +99,14 @@ We are going to divide this section into different parts, which are the differen
 
 <table>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Attack</td><td>
 
 [Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Attack.wav?raw=true)
 
 </td><td></td>
 </tr>
 <tr>
-<td>Mission 1-2</td><td>
+<td>Shuriken Attack</td><td>
 
 [Shuriken Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Shuriken_Attack.wav?raw=true)
 
@@ -114,20 +114,20 @@ We are going to divide this section into different parts, which are the differen
 </td>
 </tr>
 <tr>
-<td>Mission 1-3 (Boss)</td><td>
+<td>Jump</td><td>
 
 [Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
 </td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Boss Clear</td><td>
+<td>Platform Jump</td><td>
 
 [Platform Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Plataform_Jump.wav?raw=true)
 
 </td><td>IMAGEN</td>
 </tr>
 <tr>
-<td>Game Over</td><td>
+<td>Die</td><td>
 
 [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Die.wav?raw=true)
 </td><td>IMAGEN</td>
@@ -137,9 +137,9 @@ We are going to divide this section into different parts, which are the differen
  ### Basic Enemy
 <table>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Strike</td><td>
 
- [Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
+[Strike](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Basic%20Enemy/Strike.wav?raw=true)
 
 </td><td></td>
 </tr>
@@ -148,7 +148,7 @@ We are going to divide this section into different parts, which are the differen
  ### Pistol Enemy
 <table>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Shoot</td><td>
 
 [Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
 </td><td></td>
@@ -158,7 +158,7 @@ We are going to divide this section into different parts, which are the differen
  ### Shield Enemy (_Both_)
 <table>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Parry Attack</td><td>
 
 [Parry Attack](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Shield%20Enemy%20(Both)/Parry_Attack.wav?raw=true)
 
@@ -169,7 +169,7 @@ We are going to divide this section into different parts, which are the differen
  ### Boss
 <table>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Fire</td><td>
 
 [Fire](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Fire_Boss.wav?raw=true)
 
@@ -177,7 +177,7 @@ We are going to divide this section into different parts, which are the differen
 </tr>
 
 <tr>
-<td>Mission 1-1</td><td>
+<td>Get Shooted</td><td>
 
 [Get Shooted](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted.wav?raw=true)
 
@@ -185,15 +185,14 @@ We are going to divide this section into different parts, which are the differen
 </tr>
 
 <tr>
-<td>Mission 1-1</td><td>
+<td>Get Shooted (right area)</td><td>
 
 [Get Shooted (right area)](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Get_Shooted(right%20area).wav?raw=true)
-
 
 </td><td></td>
 </tr>
 <tr>
-<td>Mission 1-1</td><td>
+<td>Boss Die</td><td>
 
 [Die](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Boss/Boss_Die.wav?raw=true)
 
