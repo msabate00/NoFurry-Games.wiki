@@ -69,6 +69,8 @@ In this section, we are going to put all the background songs that are in the di
 We are going to divide this section into different parts, which are the different enemies, and the main character itself. Also a list of effects that are executed at specific times during the game.
 
  ### Special Sounds
+In this category, all sounds are placed, which are activated at a specific time.
+
 <table>
 <tr>
 <td>Coin</td><td>
@@ -130,6 +132,7 @@ We are going to divide this section into different parts, which are the differen
 </table>
 
  ### Character Sounds
+In this category are placed, all the sounds that the main character emits when doing actions
 
 <table>
 <tr>
