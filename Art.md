@@ -32,7 +32,7 @@ Once we have the MNG file generated, we can transform it into PDF thanks to a co
 Here you will find an image with all the sprites that the player can make:
 ![SpriteSheet_transparente_junto](https://user-images.githubusercontent.com/71668554/221435863-89a239a5-b9e6-45f2-b707-875352edcc50.png)
 
-Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/arcade/shinobi/sheet/60652/)]
+Font: Spriters Resource, by jin317. [[LINK](https://www.spriters-resource.com/arcade/shinobi/sheet/60652/)]<br>
 *[SpriteSheet](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Sprites/Player/SpriteSheet_transparente.png) of the player* <br><br>
 
 ### Enemies level 1
