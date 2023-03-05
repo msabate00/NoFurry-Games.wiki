@@ -44,7 +44,9 @@ IMAGEN
 
 [Boss clear](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Music/Boss_Clear.ogg?raw=true)
 
-</td><td>IMAGEN
+</td><td>
+
+IMAGEN
 
 </td>
 </tr>
@@ -73,7 +75,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-
+![MONEDAS](https://user-images.githubusercontent.com/125254483/222981751-e8e06144-0333-400d-83a4-6e237a09f92f.png)
 
 </td>
 </tr>
@@ -84,7 +86,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-
+![RESCATE](https://user-images.githubusercontent.com/125254483/222981766-7fac555f-fcf9-4e17-b12b-b630ed6a1273.png)
 
 </td>
 </tr>
@@ -95,7 +97,7 @@ We are going to divide this section into different parts, which are the differen
 
 </td><td>
 
-IMAGEN
+![MISSION 1](https://user-images.githubusercontent.com/125254483/222981792-913d2f84-95bc-40a5-a1da-2e3680d1d44a.png)
 
 </td>
 </tr>
@@ -104,11 +106,12 @@ IMAGEN
 
 [1](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/1.wav?raw=true)
 
-</td><td>
+<tr>
+<td>Typewriter</td><td>
 
-IMAGEN
-
+[Typewriter](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
 </td>
+</tr>
 </tr>
 <tr>
 <td>Finished</td><td>
@@ -121,16 +124,7 @@ IMAGEN
 
 </td>
 </tr>
-<tr>
-<td>Typewriter</td><td>
 
-[Typewriter](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Generic%20Sounds/Mission/Typewriter.wav?raw=true)
-</td><td>
-
-
-
-</td>
-</tr>
 </table>
 
  ### Character Sounds
