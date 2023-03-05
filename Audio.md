@@ -57,7 +57,8 @@ IMAGEN
 
 </td><td>
 
-IMAGEN
+![Game Over](https://user-images.githubusercontent.com/125254483/222982298-153cf565-1e16-40ba-a619-d85f6dd02cb7.png)
+
 
 </td>
 </tr>
@@ -148,7 +149,7 @@ IMAGEN
 
 </td><td>
 
-
+![DISPARO](https://user-images.githubusercontent.com/125254483/222982152-bda60392-e4fd-41d8-9143-e6a92cec943f.png)
 
 </td>
 </tr>
@@ -158,7 +159,8 @@ IMAGEN
 [Jump](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/main%20character/Jump.wav?raw=true)
 </td><td>
 
-IMAGEN
+![SALTO](https://user-images.githubusercontent.com/125254483/222982160-3c28cdc8-afdb-4723-ace3-bdfab68ca8b0.png)
+
 
 </td>
 </tr>
@@ -169,7 +171,8 @@ IMAGEN
 
 </td><td>
 
-IMAGEN
+![SALO ALTO](https://user-images.githubusercontent.com/125254483/222982165-884c1a48-80e0-477d-955f-d1477f303618.png)
+
 
 </td>
 </tr>
@@ -194,6 +197,7 @@ IMAGEN
 
 </td><td>
 
+![PATADA](https://user-images.githubusercontent.com/125254483/222982189-80b867e4-5d7e-4d67-af25-aac52e8352a4.png)
 
 
 </td>
@@ -208,6 +212,7 @@ IMAGEN
 [Shoot](https://github.com/msabate00/NoFurry-Games/blob/main/multimedia/Audio/Effects/Pistol%20Enemy/Shoot.wav?raw=true)
 </td><td>
 
+![ENEMIGO DISPARA](https://user-images.githubusercontent.com/125254483/222982196-1f845132-79e9-468b-8833-966b8890ae29.png)
 
 
 </td>
@@ -223,6 +228,7 @@ IMAGEN
 
 </td><td>
 
+![DAÑO A ESCUDO](https://user-images.githubusercontent.com/125254483/222982203-d81bcb1b-64ac-47f1-92d4-fa82442d4a07.png)
 
 
 </td>
@@ -238,6 +244,7 @@ IMAGEN
 
 </td><td>
 
+![Fire](https://user-images.githubusercontent.com/125254483/222982223-491a2efb-798c-44d6-a3eb-9bffcb2b15c2.png)
 
 
 </td>
